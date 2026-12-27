@@ -1,0 +1,124 @@
+++ Solve  registers
+** Equations ordered**
+{S31:=x}
+{S10:=z}
+{S14:=z}
+{S20:=z}
+{S11:=1}
+{S7:=y}
+{S6:=y}
+{S4:=1}
+{S1:=x}
+{S5:=mask32(S4)}
+{S3:=sxt32(S2)}
+{S24:=sxt32(S22)}
+{S27:=S24^S24}
+{S29:=S27|1}
+{S30:=mask32(S29)}
+{S21:=S20+4}
+{S15:=+[4](S14)}
+{S19:=<<[32](S17)}
+{S18:=S19|S16}
+{S13:=S12+S11}
+{S9:=sxt32(S8)}
+Solutions: S31<-x, S30<-1, S29<-1, S28<-1, S27<-0, S26<-0, S25<-S24, S23<-S24, S21<-z+4, S20<-z, S15<-z+4, S14<-z, S11<-1, S10<-z, S7<-y, S6<-y, S5<-1, S4<-1, S1<-x
+Unsolved equations:
+S9:=sxt32(S8)
+S13:=S12+1
+S18:=S19|S16
+S19:=<<[32](S17)
+S24:=sxt32(S22)
+S3:=sxt32(S2)
++++++++++++++++++++++++
+[(eeid=a action=R[x]=S2)] ->
+    [(eeid=h action=W[x]=1)]
+    [(eeid=l action=W[x]=0)]
+[(eeid=c action=R[y]=S8)] ->
+    [(eeid=b action=W[y]=1)]
+    [(eeid=k action=W[y]=0)]
+[(eeid=e action=R[z]=S16) (eeid=f action=R[z+4]=S17)] ->
+    [(eeid=i action=W[z]=0) (eeid=j action=W[z+4]=0)]
+[(eeid=g action=R[z+4]=S22)] ->
+    [(eeid=j action=W[z+4]=0)]
+** Equations ordered**
+{S2:=1}
+{S8:=1}
+{S16:=0}
+{S17:=0}
+{S22:=0}
+{S9:=sxt32(S8)}
+{S13:=S12+1}
+{S19:=<<[32](S17)}
+{S18:=S19|S16}
+{S24:=sxt32(S22)}
+{S3:=sxt32(S2)}
+Solutions: S24<-0, S22<-0, S19<-0, S18<-0, S17<-0, S16<-0, S9<-1, S8<-1, S3<-1, S2<-1
+Unsolved equations:
+S13:=S12+1
+Unsolvable system
+no cycle
+Warning: Candidate rejected for remaining equations.
+** Equations ordered**
+{S2:=0}
+{S8:=1}
+{S16:=0}
+{S17:=0}
+{S22:=0}
+{S9:=sxt32(S8)}
+{S13:=S12+1}
+{S19:=<<[32](S17)}
+{S18:=S19|S16}
+{S24:=sxt32(S22)}
+{S3:=sxt32(S2)}
+Solutions: S24<-0, S22<-0, S19<-0, S18<-0, S17<-0, S16<-0, S9<-1, S8<-1, S3<-0, S2<-0
+Unsolved equations:
+S13:=S12+1
+Unsolvable system
+no cycle
+Warning: Candidate rejected for remaining equations.
+** Equations ordered**
+{S2:=1}
+{S8:=0}
+{S16:=0}
+{S17:=0}
+{S22:=0}
+{S9:=sxt32(S8)}
+{S13:=S12+1}
+{S19:=<<[32](S17)}
+{S18:=S19|S16}
+{S24:=sxt32(S22)}
+{S3:=sxt32(S2)}
+Solutions: S24<-0, S22<-0, S19<-0, S18<-0, S17<-0, S16<-0, S9<-0, S8<-0, S3<-1, S2<-1
+Unsolved equations:
+S13:=S12+1
+Unsolvable system
+no cycle
+Warning: Candidate rejected for remaining equations.
+** Equations ordered**
+{S2:=0}
+{S8:=0}
+{S16:=0}
+{S17:=0}
+{S22:=0}
+{S9:=sxt32(S8)}
+{S13:=S12+1}
+{S19:=<<[32](S17)}
+{S18:=S19|S16}
+{S24:=sxt32(S22)}
+{S3:=sxt32(S2)}
+Solutions: S24<-0, S22<-0, S19<-0, S18<-0, S17<-0, S16<-0, S9<-0, S8<-0, S3<-0, S2<-0
+Unsolved equations:
+S13:=S12+1
+Unsolvable system
+no cycle
+Warning: Candidate rejected for remaining equations.
+Test LB+mixed1 Allowed
+States 0
+No
+Witnesses
+Positive: 0 Negative: 0
+Condition exists (0:x5=1 /\ 1:x1=0 /\ 1:x5=1 /\ 1:x9=1 /\ 1:x10=0)
+Observation LB+mixed1 Never 0 0
+Time LB+mixed1 0.01
+Hash=79a8c230a2b40f02ef6ab9d1dd206a3c
+

@@ -1,0 +1,11 @@
+--- a/lib/Archs.ml
++++ b/lib/Archs.ml
+@@ -125,7 +125,7 @@
+ let compare = compare
+ 
+ let has_mixed_mode = function
+-  | `AArch64|`X86_64 -> true
++  | `AArch64|`X86_64|`RISCV -> true
+   | _ -> false
+ 
+ let get_sysarch a ca = match a with

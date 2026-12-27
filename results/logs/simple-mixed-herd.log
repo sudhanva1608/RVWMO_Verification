@@ -1,0 +1,11 @@
+Test SimpleMixed Allowed
+States 1
+0:x5=1;
+Ok
+Witnesses
+Positive: 1 Negative: 0
+Condition exists (0:x5=1)
+Observation SimpleMixed Always 1 0
+Time SimpleMixed 0.00
+Hash=7f0d5a67e133ab8d809c62f280fb6be8
+
