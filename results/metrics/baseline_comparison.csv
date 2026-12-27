@@ -1,0 +1,4 @@
+test,herd_states,rmem_states,herd_observation,rmem_observation,herd_runtime_s,rmem_runtime_s
+LB-mixed1,4,3,Sometimes,Never,0.01,0.823286
+LB-mixed2,6,5,Never,Never,0.07,6.568778
+LB-mixed2-targeted,6,5,Sometimes,Never,0.06,6.700417
