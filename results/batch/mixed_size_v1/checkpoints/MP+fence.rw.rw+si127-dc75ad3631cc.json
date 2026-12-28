@@ -1,0 +1,39 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si127.litmus",
+  "sha256": "12b7d8c218b84dbc8ac28fddb59a86f9ccb52862b1a2f35c8a7e5107f67bba8a",
+  "timeout": 60,
+  "config_hash": "a9d72c76a4c78eaabb571d81b18b5ef7081cc339d66d9ecd47d430faf66feb04",
+  "herd": {
+    "tool": "herd7",
+    "test": "MP+fence.rw.rw+si127",
+    "state_count": 0,
+    "states": [],
+    "observation": null,
+    "positive": 0,
+    "negative": 0,
+    "model_runtime": null,
+    "process_runtime": 0.049275137999757135,
+    "valid": false,
+    "error": "Exit code 2"
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "MP+fence.rw.rw+si127",
+    "state_count": 4,
+    "states": [
+      {
+        "1:x2": 0
+      },
+      {
+        "1:x2": 17
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": null,
+    "process_runtime": 0.31845777800026553,
+    "valid": false,
+    "error": "State count mismatch: expected 4, parsed 2"
+  }
+}

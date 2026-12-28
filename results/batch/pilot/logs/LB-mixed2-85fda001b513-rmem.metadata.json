@@ -1,0 +1,26 @@
+{
+  "tool": "rmem",
+  "test": "LB-mixed2",
+  "command": [
+    "opam",
+    "exec",
+    "--switch=opam-4.11.2-for-rmem",
+    "--",
+    "rmem",
+    "-model",
+    "flat",
+    "-interactive",
+    "false",
+    "-pp_hex",
+    "true",
+    "-eager",
+    "true",
+    "-hash_prune",
+    "true",
+    "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/mixed-size/HAND/LB-mixed2.litmus"
+  ],
+  "returncode": 0,
+  "runtime": 6.7359346969997205,
+  "timed_out": false,
+  "error": null
+}

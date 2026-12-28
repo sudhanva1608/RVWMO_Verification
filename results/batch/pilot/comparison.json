@@ -1,0 +1,386 @@
+{
+  "summary": {
+    "total_tests": 3,
+    "valid_comparisons": 3,
+    "invalid_comparisons": 0,
+    "state_disagreements": 3,
+    "observation_disagreements": 1,
+    "classifications": {
+      "HERD_SUPERSET": 3
+    }
+  },
+  "experiments": [
+    {
+      "test": "LB-mixed1",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": true,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 1.567245,
+      "herd_process_runtime": 0.25194673499981945,
+      "rmem_process_runtime": 1.8427439160000176,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x10": 0,
+          "1:x5": 1,
+          "1:x9": 1
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB-mixed1",
+        "state_count": 4,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 1,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 1,
+            "1:x1": 0,
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x10": 0
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.01,
+        "process_runtime": 0.25194673499981945,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB-mixed1",
+        "state_count": 3,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 1,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 1.567245,
+        "process_runtime": 1.8427439160000176,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LB-mixed2",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 6,
+      "rmem_states": 5,
+      "common_states": 5,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": false,
+      "herd_model_runtime": 0.06,
+      "rmem_model_runtime": 6.710632,
+      "herd_process_runtime": 0.12118009999994683,
+      "rmem_process_runtime": 6.7359346969997205,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "0:x5": 1,
+          "1:x7": 1114113,
+          "1:x8": 1114113,
+          "1:x9": 17,
+          "[x]": 1,
+          "[y]": 1114113
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB-mixed2",
+        "state_count": 6,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114113,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114113,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 6,
+        "model_runtime": 0.06,
+        "process_runtime": 0.12118009999994683,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB-mixed2",
+        "state_count": 5,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114113,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 5,
+        "model_runtime": 6.710632,
+        "process_runtime": 6.7359346969997205,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LB-mixed3",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": false,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 0.277765,
+      "herd_process_runtime": 0.047972527999718295,
+      "rmem_process_runtime": 0.38624382099987997,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "0:x5": 1,
+          "1:x7": 0,
+          "1:x8": 1,
+          "1:x9": 0,
+          "[x]": 1,
+          "[y]": 1
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB-mixed3",
+        "state_count": 4,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 1,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 0,
+            "1:x8": 1,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 4,
+        "model_runtime": 0.01,
+        "process_runtime": 0.047972527999718295,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB-mixed3",
+        "state_count": 3,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[y]": 1,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 1,
+            "1:x9": 0,
+            "[y]": 1,
+            "[x]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[y]": 1,
+            "[x]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 0.277765,
+        "process_runtime": 0.38624382099987997,
+        "valid": true,
+        "error": null
+      }
+    }
+  ]
+}

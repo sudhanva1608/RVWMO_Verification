@@ -1,0 +1,26 @@
+{
+  "tool": "rmem",
+  "test": "MP+fence.rw.rw+ctrl-rfi-si-addr",
+  "command": [
+    "opam",
+    "exec",
+    "--switch=opam-4.11.2-for-rmem",
+    "--",
+    "rmem",
+    "-model",
+    "flat",
+    "-interactive",
+    "false",
+    "-pp_hex",
+    "true",
+    "-eager",
+    "true",
+    "-hash_prune",
+    "true",
+    "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+ctrl-rfi-si-addr.litmus"
+  ],
+  "returncode": 0,
+  "runtime": 0.9576346339999873,
+  "timed_out": false,
+  "error": null
+}

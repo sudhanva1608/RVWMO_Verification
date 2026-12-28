@@ -1,0 +1,109 @@
+RVWMO BATCH VERIFICATION
+============================================================
+Tests: 32
+Timeout: 60
+Output: results/batch/mixed_size_v1
+Resume: True
+============================================================
+[1/32] LB-mixed1
+  HERD_SUPERSET | resumed=False
+[2/32] LB-mixed2
+  HERD_SUPERSET | resumed=False
+[3/32] LB-mixed3
+  HERD_SUPERSET | resumed=False
+[4/32] LR-SC-mixed1
+  RMEM_SUPERSET | resumed=False
+[5/32] LR-SC-mixed2
+  INVALID | resumed=False
+  herd7: None | rmem: None
+[6/32] LB+data+pod-rfi-pos-data+MIX1
+  INVALID | resumed=False
+  herd7: None | rmem: Unsupported state assignment: 1:x8=x
+[7/32] MIX1
+  INVALID | resumed=False
+  herd7: None | rmem: State count mismatch: expected 1, parsed 0
+[8/32] MP+fence.rw.rw+[fr-rf]-si1
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 14, parsed 8
+[9/32] MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1
+  INVALID | resumed=False
+  herd7: None | rmem: State count mismatch: expected 4, parsed 2
+[10/32] MP+fence.rw.rw+ctrl-rfi-si-addr
+  INVALID | resumed=False
+  herd7: None | rmem: State count mismatch: expected 4, parsed 2
+[11/32] MP+fence.rw.rw+ctrl-si-rfi-addr
+  INVALID | resumed=False
+  herd7: None | rmem: State count mismatch: expected 4, parsed 2
+[12/32] MP+fence.rw.rw+pos-si1
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 6, parsed 4
+[13/32] MP+fence.rw.rw+si-pos-addr
+  INVALID | resumed=False
+  herd7: None | rmem: State count mismatch: expected 4, parsed 1
+[14/32] MP+fence.rw.rw+si
+  HERD_SUPERSET | resumed=False
+[15/32] MP+fence.rw.rw+si1
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[16/32] MP+fence.rw.rw+si127
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[17/32] MP+fence.rw.rw+si15
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[18/32] MP+fence.rw.rw+si3
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[19/32] MP+fence.rw.rw+si31
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[20/32] MP+fence.rw.rw+si63
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[21/32] MP+fence.rw.rw+si7
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[22/32] MP+si+fence.rw.rw
+  HERD_SUPERSET | resumed=False
+[23/32] MP+si1+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[24/32] MP+si127+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[25/32] MP+si15+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[26/32] MP+si3+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[27/32] MP+si31+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[28/32] MP+si63+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[29/32] MP+si7+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: State count mismatch: expected 4, parsed 2
+[30/32] MP+sis
+  AGREEMENT | resumed=False
+[31/32] S+fence.rw.rw+si-pos-addr
+  HERD_SUPERSET | resumed=False
+[32/32] WRR+2W+sis
+  HERD_SUPERSET | resumed=False
+
+FINAL SUMMARY
+{
+  "total_tests": 32,
+  "valid_comparisons": 9,
+  "invalid_comparisons": 23,
+  "state_disagreements": 8,
+  "observation_disagreements": 5,
+  "classifications": {
+    "HERD_SUPERSET": 7,
+    "RMEM_SUPERSET": 1,
+    "INVALID": 23,
+    "AGREEMENT": 1
+  }
+}

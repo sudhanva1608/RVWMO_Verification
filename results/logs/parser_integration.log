@@ -1,0 +1,88 @@
+
+============================================================
+TEST: LB-mixed1
+
+Tool: herd7
+Valid: True
+Error: None
+States: 4
+Observation: Sometimes
+Positive: 1
+Negative: 3
+Model runtime: 0.02
+Parsed states:
+  1: {'0:x5': 0, '1:x1': 0, '1:x5': 0, '1:x9': 1, '1:x10': 0}
+  2: {'0:x5': 0, '1:x1': 0, '1:x5': 1, '1:x9': 1, '1:x10': 0}
+  3: {'0:x5': 1, '1:x1': 0, '1:x5': 0, '1:x9': 1, '1:x10': 0}
+  4: {'0:x5': 1, '1:x1': 0, '1:x5': 1, '1:x9': 1, '1:x10': 0}
+
+Tool: rmem
+Valid: True
+Error: None
+States: 3
+Observation: Never
+Positive: 0
+Negative: 3
+Model runtime: 1.491672
+Parsed states:
+  1: {'0:x5': 0, '1:x1': 0, '1:x5': 0, '1:x9': 1, '1:x10': 0}
+  2: {'0:x5': 0, '1:x1': 0, '1:x5': 1, '1:x9': 1, '1:x10': 0}
+  3: {'0:x5': 1, '1:x1': 0, '1:x5': 0, '1:x9': 1, '1:x10': 0}
+
+============================================================
+TEST: LB-mixed2
+
+Tool: herd7
+Valid: True
+Error: None
+States: 6
+Observation: Never
+Positive: 0
+Negative: 6
+Model runtime: 0.05
+Parsed states:
+  1: {'0:x5': 0, '1:x7': 1114112, '1:x8': 1114112, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  2: {'0:x5': 0, '1:x7': 1114112, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  3: {'0:x5': 0, '1:x7': 1114113, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  4: {'0:x5': 1, '1:x7': 1114112, '1:x8': 1114112, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  5: {'0:x5': 1, '1:x7': 1114112, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  6: {'0:x5': 1, '1:x7': 1114113, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+
+Tool: rmem
+Valid: False
+Error: Unsupported state assignment: y=0x110001
+States: 5
+Observation: Never
+Positive: 0
+Negative: 5
+Model runtime: None
+Parsed states:
+
+============================================================
+TEST: LB-mixed2-targeted
+
+Tool: herd7
+Valid: True
+Error: None
+States: 6
+Observation: Sometimes
+Positive: 1
+Negative: 5
+Model runtime: 0.06
+Parsed states:
+  1: {'0:x5': 0, '1:x7': 1114112, '1:x8': 1114112, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  2: {'0:x5': 0, '1:x7': 1114112, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  3: {'0:x5': 0, '1:x7': 1114113, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  4: {'0:x5': 1, '1:x7': 1114112, '1:x8': 1114112, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  5: {'0:x5': 1, '1:x7': 1114112, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+  6: {'0:x5': 1, '1:x7': 1114113, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+
+Tool: rmem
+Valid: False
+Error: Unsupported state assignment: y=0x110001
+States: 5
+Observation: Never
+Positive: 0
+Negative: 5
+Model runtime: None
+Parsed states:

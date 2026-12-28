@@ -1,0 +1,90 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/HAND/LR-SC-mixed1.litmus",
+  "sha256": "8cb4be6859a89278a87a8f9e246f5042697a22733885773a707a2fbc2a725046",
+  "timeout": 60,
+  "config_hash": "a9d72c76a4c78eaabb571d81b18b5ef7081cc339d66d9ecd47d430faf66feb04",
+  "herd": {
+    "tool": "herd7",
+    "test": "LR-SC-mixed1",
+    "state_count": 1,
+    "states": [
+      {
+        "0:x5": 0,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 0
+      }
+    ],
+    "observation": "Never",
+    "positive": 0,
+    "negative": 1,
+    "model_runtime": 0.0,
+    "process_runtime": 0.04632332300025155,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "LR-SC-mixed1",
+    "state_count": 7,
+    "states": [
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 1
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 1,
+        "1:x8": 0,
+        "[x]": 4294967297
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 1,
+        "1:x8": 1,
+        "[x]": 1
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967296
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 0
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967297
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967296
+      }
+    ],
+    "observation": "Never",
+    "positive": 0,
+    "negative": 7,
+    "model_runtime": 0.520706,
+    "process_runtime": 0.6461925429998701,
+    "valid": true,
+    "error": null
+  }
+}

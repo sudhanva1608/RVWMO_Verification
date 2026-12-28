@@ -1,0 +1,15 @@
+{
+  "total_tests": 3,
+  "valid_comparisons": 3,
+  "invalid_comparisons": 0,
+  "state_disagreements": 3,
+  "observation_disagreements": 1,
+  "classifications": {
+    "HERD_SUPERSET": 3
+  },
+  "planned_tests": 3,
+  "completed_tests": 3,
+  "resumed_tests": 3,
+  "timeout_seconds": 60,
+  "elapsed_seconds": 0.033543464000103995
+}

@@ -1,0 +1,53 @@
+test_batch_reporting (test_batch.TestBatchVerifier.test_batch_reporting) ... [1/1] sample
+  AGREEMENT | resumed=False
+ok
+test_changed_configuration (test_batch.TestBatchVerifier.test_changed_configuration) ... ok
+test_changed_test_content (test_batch.TestBatchVerifier.test_changed_test_content) ... ok
+test_changed_timeout (test_batch.TestBatchVerifier.test_changed_timeout) ... ok
+test_checkpoint_resume (test_batch.TestBatchVerifier.test_checkpoint_resume) ... ok
+test_corrupted_checkpoint (test_batch.TestBatchVerifier.test_corrupted_checkpoint) ... ok
+test_fresh_execution (test_batch.TestBatchVerifier.test_fresh_execution) ... ok
+test_invalid_checkpoint (test_batch.TestBatchVerifier.test_invalid_checkpoint) ... ok
+test_raw_log_preservation (test_batch.TestBatchVerifier.test_raw_log_preservation) ... ok
+test_resume_disabled (test_batch.TestBatchVerifier.test_resume_disabled) ... ok
+test_assignment_order_independence (test_comparator.TestStateComparator.test_assignment_order_independence) ... ok
+test_bidirectional_difference (test_comparator.TestStateComparator.test_bidirectional_difference) ... ok
+test_different_test_names (test_comparator.TestStateComparator.test_different_test_names) ... ok
+test_duplicate_states (test_comparator.TestStateComparator.test_duplicate_states) ... ok
+test_herd_superset (test_comparator.TestStateComparator.test_herd_superset) ... ok
+test_identical_states (test_comparator.TestStateComparator.test_identical_states) ... ok
+test_incompatible_locations (test_comparator.TestStateComparator.test_incompatible_locations) ... ok
+test_invalid_input (test_comparator.TestStateComparator.test_invalid_input) ... ok
+test_observation_only (test_comparator.TestStateComparator.test_observation_only) ... ok
+test_rmem_superset (test_comparator.TestStateComparator.test_rmem_superset) ... ok
+test_decimal_register (test_parser.TestOutputParser.test_decimal_register) ... ok
+test_duplicate_location (test_parser.TestOutputParser.test_duplicate_location) ... ok
+test_empty_state (test_parser.TestOutputParser.test_empty_state) ... ok
+test_equivalent_model_states (test_parser.TestOutputParser.test_equivalent_model_states) ... ok
+test_herd_memory_location (test_parser.TestOutputParser.test_herd_memory_location) ... ok
+test_hexadecimal_register (test_parser.TestOutputParser.test_hexadecimal_register) ... ok
+test_invalid_assignment (test_parser.TestOutputParser.test_invalid_assignment) ... ok
+test_negative_value (test_parser.TestOutputParser.test_negative_value) ... ok
+test_rmem_memory_location (test_parser.TestOutputParser.test_rmem_memory_location) ... ok
+test_classification (test_reporter.TestExperimentReporter.test_classification) ... ok
+test_csv_output (test_reporter.TestExperimentReporter.test_csv_output) ... ok
+test_empty_report (test_reporter.TestExperimentReporter.test_empty_report) ... ok
+test_invalid_comparison (test_reporter.TestExperimentReporter.test_invalid_comparison) ... ok
+test_json_output (test_reporter.TestExperimentReporter.test_json_output) ... ok
+test_summary (test_reporter.TestExperimentReporter.test_summary) ... ok
+test_incomplete_output (test_rmem_format.TestRmemFormat.test_incomplete_output) ... ok
+test_mixed_markers (test_rmem_format.TestRmemFormat.test_mixed_markers) ... ok
+test_normal_marker (test_rmem_format.TestRmemFormat.test_normal_marker) ... ok
+test_star_marker (test_rmem_format.TestRmemFormat.test_star_marker) ... ok
+test_symbolic_value_rejected (test_rmem_format.TestRmemFormat.test_symbolic_value_rejected) ... ok
+test_failed_execution (test_runner.TestToolRunner.test_failed_execution) ... ok
+test_missing_executable (test_runner.TestToolRunner.test_missing_executable) ... ok
+test_runtime_measurement (test_runner.TestToolRunner.test_runtime_measurement) ... ok
+test_stderr_capture (test_runner.TestToolRunner.test_stderr_capture) ... ok
+test_successful_execution (test_runner.TestToolRunner.test_successful_execution) ... ok
+test_timeout (test_runner.TestToolRunner.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 1.345s
+
+OK

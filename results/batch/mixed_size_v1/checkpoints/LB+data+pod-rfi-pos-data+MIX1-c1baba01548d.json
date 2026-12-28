@@ -1,0 +1,75 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/LB+data+pod-rfi-pos-data+MIX1.litmus",
+  "sha256": "e3c0560ef281dd37d07c569e96d4cc68219a9de13df917b589e761ad8064c11f",
+  "timeout": 60,
+  "config_hash": "a9d72c76a4c78eaabb571d81b18b5ef7081cc339d66d9ecd47d430faf66feb04",
+  "herd": {
+    "tool": "herd7",
+    "test": "LB+data+pod-rfi-pos-data+MIX1",
+    "state_count": 6,
+    "states": [
+      {
+        "0:x5": 0,
+        "1:x5": 0,
+        "1:x8": 4352,
+        "1:x9": 17,
+        "[y]": 4368
+      },
+      {
+        "0:x5": 0,
+        "1:x5": 0,
+        "1:x8": 4368,
+        "1:x9": 17,
+        "[y]": 4368
+      },
+      {
+        "0:x5": 0,
+        "1:x5": 16,
+        "1:x8": 4368,
+        "1:x9": 17,
+        "[y]": 4368
+      },
+      {
+        "0:x5": 1,
+        "1:x5": 0,
+        "1:x8": 4352,
+        "1:x9": 17,
+        "[y]": 4368
+      },
+      {
+        "0:x5": 1,
+        "1:x5": 0,
+        "1:x8": 4368,
+        "1:x9": 17,
+        "[y]": 4368
+      },
+      {
+        "0:x5": 1,
+        "1:x5": 16,
+        "1:x8": 4368,
+        "1:x9": 17,
+        "[y]": 4368
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 5,
+    "model_runtime": 0.04,
+    "process_runtime": 0.07190459200000987,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "LB+data+pod-rfi-pos-data+MIX1",
+    "state_count": 5,
+    "states": [],
+    "observation": "Never",
+    "positive": 0,
+    "negative": 5,
+    "model_runtime": null,
+    "process_runtime": 3.084072087000095,
+    "valid": false,
+    "error": "Unsupported state assignment: 1:x8=x"
+  }
+}

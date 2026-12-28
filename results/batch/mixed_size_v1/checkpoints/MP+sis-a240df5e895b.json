@@ -1,0 +1,46 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+sis.litmus",
+  "sha256": "33018eaf954e75b2d779f965e03fda4e60587133b9a7c21d01a02064e088e4ed",
+  "timeout": 60,
+  "config_hash": "a9d72c76a4c78eaabb571d81b18b5ef7081cc339d66d9ecd47d430faf66feb04",
+  "herd": {
+    "tool": "herd7",
+    "test": "MP+sis",
+    "state_count": 2,
+    "states": [
+      {
+        "1:x2": 0
+      },
+      {
+        "1:x2": 4368
+      }
+    ],
+    "observation": "Never",
+    "positive": 0,
+    "negative": 2,
+    "model_runtime": 0.0,
+    "process_runtime": 0.04038359700007277,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "MP+sis",
+    "state_count": 2,
+    "states": [
+      {
+        "1:x2": 0
+      },
+      {
+        "1:x2": 4368
+      }
+    ],
+    "observation": "Never",
+    "positive": 0,
+    "negative": 2,
+    "model_runtime": 0.143646,
+    "process_runtime": 0.23595580399978644,
+    "valid": true,
+    "error": null
+  }
+}

@@ -1,0 +1,15 @@
+Test MP+fence.rw.rw+pos-si1 Allowed
+Memory-writes=
+States 6
+1     :>1:x2=0x0; 1:x3=0x0;  via "1;2;0;3;0"
+2     :>1:x2=0x0; 1:x3=0x11;  via "0;1;2;3;0"
+1     :>1:x2=0x0; 1:x3=0x1200;  via "1;2;0;0;3"
+2     :>1:x2=0x0; 1:x3=0x1211;  via "0;1;0;2;3"
+2     *>1:x2=0x12; 1:x3=0x1200;  via "2;0;0;1;3"
+3     :>1:x2=0x12; 1:x3=0x1211;  via "0;0;1;2;3"
+Unhandled exceptions 0
+Ok
+Condition exists (1:x2=0x12 /\ 1:x3=0x1200)
+Hash=d483b2d65f617d8cb422ed91c84023a1
+Observation MP+fence.rw.rw+pos-si1 Sometimes 1 5
+Runtime: 0.340186 sec

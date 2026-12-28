@@ -1,0 +1,2679 @@
+{
+  "summary": {
+    "total_tests": 32,
+    "valid_comparisons": 9,
+    "invalid_comparisons": 23,
+    "state_disagreements": 8,
+    "observation_disagreements": 5,
+    "classifications": {
+      "HERD_SUPERSET": 7,
+      "RMEM_SUPERSET": 1,
+      "INVALID": 23,
+      "AGREEMENT": 1
+    }
+  },
+  "experiments": [
+    {
+      "test": "LB-mixed1",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": true,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 1.472654,
+      "herd_process_runtime": 0.1431446239998877,
+      "rmem_process_runtime": 1.7268069460001243,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x10": 0,
+          "1:x5": 1,
+          "1:x9": 1
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB-mixed1",
+        "state_count": 4,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 1,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 1,
+            "1:x1": 0,
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x10": 0
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.01,
+        "process_runtime": 0.1431446239998877,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB-mixed1",
+        "state_count": 3,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 0,
+            "1:x1": 0,
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x10": 0
+          },
+          {
+            "0:x5": 1,
+            "1:x1": 0,
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x10": 0
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 1.472654,
+        "process_runtime": 1.7268069460001243,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LB-mixed2",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 6,
+      "rmem_states": 5,
+      "common_states": 5,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": false,
+      "herd_model_runtime": 0.05,
+      "rmem_model_runtime": 6.653849,
+      "herd_process_runtime": 0.10455221099982737,
+      "rmem_process_runtime": 6.902668155999891,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "0:x5": 1,
+          "1:x7": 1114113,
+          "1:x8": 1114113,
+          "1:x9": 17,
+          "[x]": 1,
+          "[y]": 1114113
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB-mixed2",
+        "state_count": 6,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114113,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114113,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[x]": 1,
+            "[y]": 1114113
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 6,
+        "model_runtime": 0.05,
+        "process_runtime": 0.10455221099982737,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB-mixed2",
+        "state_count": 5,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 1114113,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114112,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 1114112,
+            "1:x8": 1114113,
+            "1:x9": 17,
+            "[y]": 1114113,
+            "[x]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 5,
+        "model_runtime": 6.653849,
+        "process_runtime": 6.902668155999891,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LB-mixed3",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": false,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 0.362656,
+      "herd_process_runtime": 0.06373656499999925,
+      "rmem_process_runtime": 0.5638891869998588,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "0:x5": 1,
+          "1:x7": 0,
+          "1:x8": 1,
+          "1:x9": 0,
+          "[x]": 1,
+          "[y]": 1
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB-mixed3",
+        "state_count": 4,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 1,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 0,
+            "1:x8": 1,
+            "1:x9": 0,
+            "[x]": 1,
+            "[y]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 4,
+        "model_runtime": 0.01,
+        "process_runtime": 0.06373656499999925,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB-mixed3",
+        "state_count": 3,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[y]": 1,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "1:x7": 0,
+            "1:x8": 1,
+            "1:x9": 0,
+            "[y]": 1,
+            "[x]": 1
+          },
+          {
+            "0:x5": 1,
+            "1:x7": 0,
+            "1:x8": 0,
+            "1:x9": 0,
+            "[y]": 1,
+            "[x]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 0.362656,
+        "process_runtime": 0.5638891869998588,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LR-SC-mixed1",
+      "valid": true,
+      "classification": "RMEM_SUPERSET",
+      "herd_states": 1,
+      "rmem_states": 7,
+      "common_states": 1,
+      "herd_only_count": 0,
+      "rmem_only_count": 6,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": false,
+      "herd_model_runtime": 0.0,
+      "rmem_model_runtime": 0.520706,
+      "herd_process_runtime": 0.04632332300025155,
+      "rmem_process_runtime": 0.6461925429998701,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [],
+      "rmem_only_states": [
+        {
+          "0:x5": 0,
+          "0:x8": 0,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x5": 0,
+          "0:x8": 0,
+          "1:x5": 1,
+          "1:x8": 0,
+          "[x]": 4294967297
+        },
+        {
+          "0:x5": 0,
+          "0:x8": 0,
+          "1:x5": 1,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 0,
+          "[x]": 4294967296
+        },
+        {
+          "0:x5": 4294967296,
+          "0:x8": 0,
+          "1:x5": 0,
+          "1:x8": 0,
+          "[x]": 4294967297
+        },
+        {
+          "0:x5": 4294967296,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 0,
+          "[x]": 4294967296
+        }
+      ],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LR-SC-mixed1",
+        "state_count": 1,
+        "states": [
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[x]": 0
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 1,
+        "model_runtime": 0.0,
+        "process_runtime": 0.04632332300025155,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LR-SC-mixed1",
+        "state_count": 7,
+        "states": [
+          {
+            "0:x5": 0,
+            "0:x8": 0,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 0,
+            "1:x5": 1,
+            "1:x8": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 0,
+            "1:x5": 1,
+            "1:x8": 1,
+            "[x]": 1
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 0,
+            "[x]": 4294967296
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[x]": 0
+          },
+          {
+            "0:x5": 4294967296,
+            "0:x8": 0,
+            "1:x5": 0,
+            "1:x8": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 4294967296,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 0,
+            "[x]": 4294967296
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 7,
+        "model_runtime": 0.520706,
+        "process_runtime": 0.6461925429998701,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LR-SC-mixed2",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 4,
+      "rmem_states": 11,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 1.610711,
+      "herd_process_runtime": 0.044769887999791536,
+      "rmem_process_runtime": 1.745243887000015,
+      "error": "Duplicate normalized states",
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LR-SC-mixed2",
+        "state_count": 4,
+        "states": [
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[x]": 4294967297,
+            "[y]": 0,
+            "[z]": 0
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 1,
+            "1:x8": 1,
+            "[x]": 4294967297,
+            "[y]": 0,
+            "[z]": 0
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[x]": 4294967297,
+            "[y]": 0,
+            "[z]": 0
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 1,
+            "1:x8": 1,
+            "[x]": 4294967297,
+            "[y]": 0,
+            "[z]": 0
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 4,
+        "model_runtime": 0.01,
+        "process_runtime": 0.044769887999791536,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LR-SC-mixed2",
+        "state_count": 11,
+        "states": [
+          {
+            "0:x5": 0,
+            "0:x8": 0,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[z]": 0,
+            "[y]": 1,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 0,
+            "1:x5": 1,
+            "1:x8": 0,
+            "[z]": 1,
+            "[y]": 1,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 0,
+            "1:x5": 1,
+            "1:x8": 1,
+            "[z]": 0,
+            "[y]": 1,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 0,
+            "[z]": 1,
+            "[y]": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[z]": 0,
+            "[y]": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 1,
+            "1:x8": 0,
+            "[z]": 1,
+            "[y]": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 0,
+            "0:x8": 1,
+            "1:x5": 1,
+            "1:x8": 1,
+            "[z]": 0,
+            "[y]": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 4294967296,
+            "0:x8": 0,
+            "1:x5": 0,
+            "1:x8": 0,
+            "[z]": 1,
+            "[y]": 1,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 4294967296,
+            "0:x8": 0,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[z]": 0,
+            "[y]": 1,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 4294967296,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 0,
+            "[z]": 1,
+            "[y]": 0,
+            "[x]": 4294967297
+          },
+          {
+            "0:x5": 4294967296,
+            "0:x8": 1,
+            "1:x5": 0,
+            "1:x8": 1,
+            "[z]": 0,
+            "[y]": 0,
+            "[x]": 4294967297
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 11,
+        "model_runtime": 1.610711,
+        "process_runtime": 1.745243887000015,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "LB+data+pod-rfi-pos-data+MIX1",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 6,
+      "rmem_states": 5,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.04,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.07190459200000987,
+      "rmem_process_runtime": 3.084072087000095,
+      "error": "One or both model results are invalid",
+      "herd_error": null,
+      "rmem_error": "Unsupported state assignment: 1:x8=x",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "LB+data+pod-rfi-pos-data+MIX1",
+        "state_count": 6,
+        "states": [
+          {
+            "0:x5": 0,
+            "1:x5": 0,
+            "1:x8": 4352,
+            "1:x9": 17,
+            "[y]": 4368
+          },
+          {
+            "0:x5": 0,
+            "1:x5": 0,
+            "1:x8": 4368,
+            "1:x9": 17,
+            "[y]": 4368
+          },
+          {
+            "0:x5": 0,
+            "1:x5": 16,
+            "1:x8": 4368,
+            "1:x9": 17,
+            "[y]": 4368
+          },
+          {
+            "0:x5": 1,
+            "1:x5": 0,
+            "1:x8": 4352,
+            "1:x9": 17,
+            "[y]": 4368
+          },
+          {
+            "0:x5": 1,
+            "1:x5": 0,
+            "1:x8": 4368,
+            "1:x9": 17,
+            "[y]": 4368
+          },
+          {
+            "0:x5": 1,
+            "1:x5": 16,
+            "1:x8": 4368,
+            "1:x9": 17,
+            "[y]": 4368
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 5,
+        "model_runtime": 0.04,
+        "process_runtime": 0.07190459200000987,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "LB+data+pod-rfi-pos-data+MIX1",
+        "state_count": 5,
+        "states": [],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 5,
+        "model_runtime": null,
+        "process_runtime": 3.084072087000095,
+        "valid": false,
+        "error": "Unsupported state assignment: 1:x8=x"
+      }
+    },
+    {
+      "test": "MIX1",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 1,
+      "rmem_states": 1,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Always",
+      "rmem_observation": "Always",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.0,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04073004499969102,
+      "rmem_process_runtime": 0.27939922099994874,
+      "error": "One or both model results are invalid",
+      "herd_error": null,
+      "rmem_error": "State count mismatch: expected 1, parsed 0",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MIX1",
+        "state_count": 1,
+        "states": [
+          {
+            "0:x4": 320999696
+          }
+        ],
+        "observation": "Always",
+        "positive": 1,
+        "negative": 0,
+        "model_runtime": 0.0,
+        "process_runtime": 0.04073004499969102,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MIX1",
+        "state_count": 1,
+        "states": [],
+        "observation": "Always",
+        "positive": 1,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.27939922099994874,
+        "valid": false,
+        "error": "State count mismatch: expected 1, parsed 0"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+[fr-rf]-si1",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 14,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04089827999996487,
+      "rmem_process_runtime": 1.388532235999719,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 14, parsed 8",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+[fr-rf]-si1",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04089827999996487,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+[fr-rf]-si1",
+        "state_count": 14,
+        "states": [
+          {
+            "1:x2": 0,
+            "1:x3": 0
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 17
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4608
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4625
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 8704
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 8721
+          },
+          {
+            "1:x2": 18,
+            "1:x3": 4608
+          },
+          {
+            "1:x2": 18,
+            "1:x3": 4625
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 13,
+        "model_runtime": null,
+        "process_runtime": 1.388532235999719,
+        "valid": false,
+        "error": "State count mismatch: expected 14, parsed 8"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 4,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.03,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.06812497199962309,
+      "rmem_process_runtime": 2.395134340000368,
+      "error": "One or both model results are invalid",
+      "herd_error": null,
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x9": 4368,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x9": 4368,
+            "1:x11": 1
+          },
+          {
+            "1:x5": 1,
+            "1:x9": 4368,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 1,
+            "1:x9": 4368,
+            "1:x11": 1
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.03,
+        "process_runtime": 0.06812497199962309,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x9": 4368,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x9": 4368,
+            "1:x11": 1
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 2.395134340000368,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+ctrl-rfi-si-addr",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 4,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.02,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.056244695000259526,
+      "rmem_process_runtime": 0.9576346339999873,
+      "error": "One or both model results are invalid",
+      "herd_error": null,
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+ctrl-rfi-si-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 1
+          },
+          {
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x11": 1
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.02,
+        "process_runtime": 0.056244695000259526,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+ctrl-rfi-si-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 1
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.9576346339999873,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+ctrl-si-rfi-addr",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 4,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.02,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.05515932999969664,
+      "rmem_process_runtime": 0.9407249599998977,
+      "error": "One or both model results are invalid",
+      "herd_error": null,
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+ctrl-si-rfi-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 1
+          },
+          {
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 1,
+            "1:x9": 1,
+            "1:x11": 1
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.02,
+        "process_runtime": 0.05515932999969664,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+ctrl-si-rfi-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x9": 1,
+            "1:x11": 1
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.9407249599998977,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+pos-si1",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 6,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.03843834799999968,
+      "rmem_process_runtime": 0.44440241099982813,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 6, parsed 4",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+pos-si1",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.03843834799999968,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+pos-si1",
+        "state_count": 6,
+        "states": [
+          {
+            "1:x2": 0,
+            "1:x3": 0
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 17
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4608
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4625
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 5,
+        "model_runtime": null,
+        "process_runtime": 0.44440241099982813,
+        "valid": false,
+        "error": "State count mismatch: expected 6, parsed 4"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si-pos-addr",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 4,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.042213741000068694,
+      "rmem_process_runtime": 0.4313492189999124,
+      "error": "One or both model results are invalid",
+      "herd_error": null,
+      "rmem_error": "State count mismatch: expected 4, parsed 1",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si-pos-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0,
+            "1:x29": 0
+          },
+          {
+            "1:x2": 0,
+            "1:x29": 16
+          },
+          {
+            "1:x2": 1,
+            "1:x29": 0
+          },
+          {
+            "1:x2": 1,
+            "1:x29": 16
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.01,
+        "process_runtime": 0.042213741000068694,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si-pos-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0,
+            "1:x29": 0
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.4313492189999124,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 1"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": true,
+      "herd_model_runtime": 0.0,
+      "rmem_model_runtime": 0.182822,
+      "herd_process_runtime": 0.03904037799975413,
+      "rmem_process_runtime": 0.27853589100004683,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "1:x2": 4352
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 16
+          },
+          {
+            "1:x2": 4352
+          },
+          {
+            "1:x2": 4368
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.0,
+        "process_runtime": 0.03904037799975413,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si",
+        "state_count": 3,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 16
+          },
+          {
+            "1:x2": 4368
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 0.182822,
+        "process_runtime": 0.27853589100004683,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si1",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.03777451999985715,
+      "rmem_process_runtime": 0.29694753400008267,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si1",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.03777451999985715,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si1",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.29694753400008267,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si127",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.049275137999757135,
+      "rmem_process_runtime": 0.31845777800026553,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si127",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.049275137999757135,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si127",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.31845777800026553,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si15",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04153314999985014,
+      "rmem_process_runtime": 0.309400450999874,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si15",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04153314999985014,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si15",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.309400450999874,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si3",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04246168500003478,
+      "rmem_process_runtime": 0.3110259730001417,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si3",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04246168500003478,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si3",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3110259730001417,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si31",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04330326699982834,
+      "rmem_process_runtime": 0.3475062010002148,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si31",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04330326699982834,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si31",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3475062010002148,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si63",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04174489600018205,
+      "rmem_process_runtime": 0.3248205169998073,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si63",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04174489600018205,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si63",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3248205169998073,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+fence.rw.rw+si7",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.0421387770002184,
+      "rmem_process_runtime": 0.31040628899972944,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+fence.rw.rw+si7",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.0421387770002184,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+fence.rw.rw+si7",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.31040628899972944,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si+fence.rw.rw",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": true,
+      "herd_model_runtime": 0.0,
+      "rmem_model_runtime": 0.165366,
+      "herd_process_runtime": 0.03868019399988043,
+      "rmem_process_runtime": 0.25916048699991734,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "1:x5": 17,
+          "1:x7": 0
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 16
+          },
+          {
+            "1:x5": 17,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 17,
+            "1:x7": 16
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.0,
+        "process_runtime": 0.03868019399988043,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si+fence.rw.rw",
+        "state_count": 3,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 16
+          },
+          {
+            "1:x5": 17,
+            "1:x7": 16
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 0.165366,
+        "process_runtime": 0.25916048699991734,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "MP+si1+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.041460427999936655,
+      "rmem_process_runtime": 0.3214088250001623,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si1+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.041460427999936655,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si1+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3214088250001623,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si127+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.047248243000012735,
+      "rmem_process_runtime": 0.31960415899993677,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si127+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.047248243000012735,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si127+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.31960415899993677,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si15+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04150595900000553,
+      "rmem_process_runtime": 0.36305554700038556,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si15+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04150595900000553,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si15+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.36305554700038556,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si3+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04372130700039634,
+      "rmem_process_runtime": 0.3537380430002486,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si3+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04372130700039634,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si3+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3537380430002486,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si31+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04606733700029508,
+      "rmem_process_runtime": 0.3620172860000821,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si31+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04606733700029508,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si31+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3620172860000821,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si63+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04720639900006063,
+      "rmem_process_runtime": 0.310995979999916,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si63+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04720639900006063,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si63+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.310995979999916,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+si7+fence.rw.rw",
+      "valid": false,
+      "classification": "INVALID",
+      "herd_states": 0,
+      "rmem_states": 4,
+      "common_states": null,
+      "herd_only_count": null,
+      "rmem_only_count": null,
+      "herd_observation": null,
+      "rmem_observation": "Sometimes",
+      "state_mismatch": null,
+      "observation_mismatch": null,
+      "herd_model_runtime": null,
+      "rmem_model_runtime": null,
+      "herd_process_runtime": 0.04164912199985338,
+      "rmem_process_runtime": 0.3109019189996616,
+      "error": "One or both model results are invalid",
+      "herd_error": "Exit code 2",
+      "rmem_error": "State count mismatch: expected 4, parsed 2",
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+si7+fence.rw.rw",
+        "state_count": 0,
+        "states": [],
+        "observation": null,
+        "positive": 0,
+        "negative": 0,
+        "model_runtime": null,
+        "process_runtime": 0.04164912199985338,
+        "valid": false,
+        "error": "Exit code 2"
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+si7+fence.rw.rw",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x5": 0,
+            "1:x7": 0
+          },
+          {
+            "1:x5": 0,
+            "1:x7": 17
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": null,
+        "process_runtime": 0.3109019189996616,
+        "valid": false,
+        "error": "State count mismatch: expected 4, parsed 2"
+      }
+    },
+    {
+      "test": "MP+sis",
+      "valid": true,
+      "classification": "AGREEMENT",
+      "herd_states": 2,
+      "rmem_states": 2,
+      "common_states": 2,
+      "herd_only_count": 0,
+      "rmem_only_count": 0,
+      "herd_observation": "Never",
+      "rmem_observation": "Never",
+      "state_mismatch": false,
+      "observation_mismatch": false,
+      "herd_model_runtime": 0.0,
+      "rmem_model_runtime": 0.143646,
+      "herd_process_runtime": 0.04038359700007277,
+      "rmem_process_runtime": 0.23595580399978644,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "MP+sis",
+        "state_count": 2,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 4368
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 2,
+        "model_runtime": 0.0,
+        "process_runtime": 0.04038359700007277,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "MP+sis",
+        "state_count": 2,
+        "states": [
+          {
+            "1:x2": 0
+          },
+          {
+            "1:x2": 4368
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 2,
+        "model_runtime": 0.143646,
+        "process_runtime": 0.23595580399978644,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "S+fence.rw.rw+si-pos-addr",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 4,
+      "rmem_states": 3,
+      "common_states": 3,
+      "herd_only_count": 1,
+      "rmem_only_count": 0,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": true,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 0.293107,
+      "herd_process_runtime": 0.042340025000157766,
+      "rmem_process_runtime": 0.4008759929997723,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "1:x29": 16,
+          "[x]": 2
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "S+fence.rw.rw+si-pos-addr",
+        "state_count": 4,
+        "states": [
+          {
+            "1:x29": 0,
+            "[x]": 1
+          },
+          {
+            "1:x29": 0,
+            "[x]": 2
+          },
+          {
+            "1:x29": 16,
+            "[x]": 1
+          },
+          {
+            "1:x29": 16,
+            "[x]": 2
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 3,
+        "model_runtime": 0.01,
+        "process_runtime": 0.042340025000157766,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "S+fence.rw.rw+si-pos-addr",
+        "state_count": 3,
+        "states": [
+          {
+            "1:x29": 0,
+            "[x]": 1
+          },
+          {
+            "1:x29": 0,
+            "[x]": 2
+          },
+          {
+            "1:x29": 16,
+            "[x]": 1
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 3,
+        "model_runtime": 0.293107,
+        "process_runtime": 0.4008759929997723,
+        "valid": true,
+        "error": null
+      }
+    },
+    {
+      "test": "WRR+2W+sis",
+      "valid": true,
+      "classification": "HERD_SUPERSET",
+      "herd_states": 19,
+      "rmem_states": 12,
+      "common_states": 12,
+      "herd_only_count": 7,
+      "rmem_only_count": 0,
+      "herd_observation": "Sometimes",
+      "rmem_observation": "Never",
+      "state_mismatch": true,
+      "observation_mismatch": true,
+      "herd_model_runtime": 0.01,
+      "rmem_model_runtime": 0.32139,
+      "herd_process_runtime": 0.05125453499977084,
+      "rmem_process_runtime": 0.43673439400026837,
+      "error": null,
+      "herd_error": null,
+      "rmem_error": null,
+      "herd_only_states": [
+        {
+          "1:x2": 0,
+          "1:x3": 32,
+          "[x]": 4384
+        },
+        {
+          "1:x2": 0,
+          "1:x3": 4384,
+          "[x]": 4368
+        },
+        {
+          "1:x2": 32,
+          "1:x3": 32,
+          "[x]": 4384
+        },
+        {
+          "1:x2": 32,
+          "1:x3": 4384,
+          "[x]": 4368
+        },
+        {
+          "1:x2": 32,
+          "1:x3": 4384,
+          "[x]": 4384
+        },
+        {
+          "1:x2": 4384,
+          "1:x3": 4368,
+          "[x]": 4368
+        },
+        {
+          "1:x2": 4384,
+          "1:x3": 4384,
+          "[x]": 4368
+        }
+      ],
+      "rmem_only_states": [],
+      "herd_result": {
+        "tool": "herd7",
+        "test": "WRR+2W+sis",
+        "state_count": 19,
+        "states": [
+          {
+            "1:x2": 0,
+            "1:x3": 0,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 0,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 32,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 32,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4368,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4384,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4384,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 32,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 32,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 4384,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 4384,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 4368,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 4368,
+            "1:x3": 4368,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 4368,
+            "1:x3": 4384,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 4384,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 4384,
+            "1:x3": 4384,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 4384,
+            "1:x3": 4384,
+            "[x]": 4384
+          }
+        ],
+        "observation": "Sometimes",
+        "positive": 1,
+        "negative": 18,
+        "model_runtime": 0.01,
+        "process_runtime": 0.05125453499977084,
+        "valid": true,
+        "error": null
+      },
+      "rmem_result": {
+        "tool": "rmem",
+        "test": "WRR+2W+sis",
+        "state_count": 12,
+        "states": [
+          {
+            "1:x2": 0,
+            "1:x3": 0,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 0,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 32,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4368,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 0,
+            "1:x3": 4384,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 32,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 32,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 4368,
+            "1:x3": 4368,
+            "[x]": 4368
+          },
+          {
+            "1:x2": 4368,
+            "1:x3": 4368,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 4368,
+            "1:x3": 4384,
+            "[x]": 4384
+          },
+          {
+            "1:x2": 4384,
+            "1:x3": 4384,
+            "[x]": 4384
+          }
+        ],
+        "observation": "Never",
+        "positive": 0,
+        "negative": 12,
+        "model_runtime": 0.32139,
+        "process_runtime": 0.43673439400026837,
+        "valid": true,
+        "error": null
+      }
+    }
+  ]
+}

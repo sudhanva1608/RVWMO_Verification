@@ -1,0 +1,40 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MIX1.litmus",
+  "sha256": "b0cc40b5282e64637eefda502baca09519cc7f6cffde41ab6e9fe032b6e2121c",
+  "timeout": 60,
+  "config_hash": "be7c828b7947edd7930233d4c1f30fe8876b8ce250bae77cf73dd28a691cfa77",
+  "herd": {
+    "tool": "herd7",
+    "test": "MIX1",
+    "state_count": 1,
+    "states": [
+      {
+        "0:x4": 320999696
+      }
+    ],
+    "observation": "Always",
+    "positive": 1,
+    "negative": 0,
+    "model_runtime": 0.0,
+    "process_runtime": 0.04230087400037519,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "MIX1",
+    "state_count": 1,
+    "states": [
+      {
+        "0:x4": 320999696
+      }
+    ],
+    "observation": "Always",
+    "positive": 1,
+    "negative": 0,
+    "model_runtime": 0.173563,
+    "process_runtime": 0.28818359899969437,
+    "valid": true,
+    "error": null
+  }
+}

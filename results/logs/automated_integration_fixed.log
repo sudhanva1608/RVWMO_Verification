@@ -1,0 +1,57 @@
+
+============================================================
+Tool: herd7
+Test: LB-mixed1
+Success: True
+Exit code: 0
+Timed out: False
+Runtime: 0.292968 seconds
+Error: None
+
+STDOUT:
+Test LB+mixed1 Allowed
+States 4
+0:x5=0; 1:x1=0; 1:x5=0; 1:x9=1; 1:x10=0;
+0:x5=0; 1:x1=0; 1:x5=1; 1:x9=1; 1:x10=0;
+0:x5=1; 1:x1=0; 1:x5=0; 1:x9=1; 1:x10=0;
+0:x5=1; 1:x1=0; 1:x5=1; 1:x9=1; 1:x10=0;
+Ok
+Witnesses
+Positive: 1 Negative: 3
+Condition exists (0:x5=1 /\ 1:x1=0 /\ 1:x5=1 /\ 1:x9=1 /\ 1:x10=0)
+Observation LB+mixed1 Sometimes 1 3
+Time LB+mixed1 0.01
+Hash=79a8c230a2b40f02ef6ab9d1dd206a3c
+
+
+
+STDERR:
+
+
+============================================================
+Tool: rmem
+Test: LB-mixed1
+Success: True
+Exit code: 0
+Timed out: False
+Runtime: 1.717021 seconds
+Error: None
+
+STDOUT:
+Test LB+mixed1 Allowed
+Memory-writes=
+States 3
+3     :>0:x5=0x0; 1:x1=0x0; 1:x5=0x0; 1:x9=0x1; 1:x10=0x0;  via "0;1;0;1;0;0;0;1;0"
+1     :>0:x5=0x0; 1:x1=0x0; 1:x5=0x1; 1:x9=0x1; 1:x10=0x0;  via "0;0;1;0;0;0;0;1;0"
+1     :>0:x5=0x1; 1:x1=0x0; 1:x5=0x0; 1:x9=0x1; 1:x10=0x0;  via "1;1;0;0;1;2;1;0;0"
+Unhandled exceptions 0
+
+No (allowed not found)
+Condition exists (0:x5=0x1 /\ 1:x1=0x0 /\ 1:x5=0x1 /\ 1:x9=0x1 /\ 1:x10=0x0)
+Hash=386f78b3a0ebe4a1a4b3727950575e2f
+Observation LB+mixed1 Never 0 3
+Runtime: 1.492011 sec
+
+
+STDERR:
+

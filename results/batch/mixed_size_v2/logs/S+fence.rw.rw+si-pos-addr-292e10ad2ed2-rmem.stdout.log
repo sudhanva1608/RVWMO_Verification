@@ -1,0 +1,13 @@
+Test S+fence.rw.rw+si-pos-addr Allowed
+Memory-writes=
+States 3
+2     :>1:x29=0x0; x=0x1;  via "0;1;0;2;0"
+1     :>1:x29=0x0; x=0x2;  via "1;2;1;0;0"
+1     :>1:x29=0x10; x=0x1;  via "0;0;1;2;0"
+Unhandled exceptions 0
+
+No (allowed not found)
+Condition exists (x=0x2 /\ 1:x29=0x10)
+Hash=f69c1a77ba9143ec83b32c4b0c3387f9
+Observation S+fence.rw.rw+si-pos-addr Never 0 3
+Runtime: 0.279330 sec

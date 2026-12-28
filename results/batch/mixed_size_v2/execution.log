@@ -1,0 +1,104 @@
+RVWMO BATCH VERIFICATION
+============================================================
+Tests: 32
+Timeout: 60
+Output: results/batch/mixed_size_v2
+Resume: True
+============================================================
+[1/32] LB-mixed1
+  HERD_SUPERSET | resumed=False
+[2/32] LB-mixed2
+  HERD_SUPERSET | resumed=False
+[3/32] LB-mixed3
+  HERD_SUPERSET | resumed=False
+[4/32] LR-SC-mixed1
+  RMEM_SUPERSET | resumed=False
+[5/32] LR-SC-mixed2
+  INVALID | resumed=False
+  herd7: None | rmem: None
+[6/32] LB+data+pod-rfi-pos-data+MIX1
+  INVALID | resumed=False
+  herd7: None | rmem: Unsupported state assignment: 1:x8=x
+[7/32] MIX1
+  AGREEMENT | resumed=False
+[8/32] MP+fence.rw.rw+[fr-rf]-si1
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[9/32] MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1
+  AGREEMENT | resumed=False
+[10/32] MP+fence.rw.rw+ctrl-rfi-si-addr
+  AGREEMENT | resumed=False
+[11/32] MP+fence.rw.rw+ctrl-si-rfi-addr
+  AGREEMENT | resumed=False
+[12/32] MP+fence.rw.rw+pos-si1
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[13/32] MP+fence.rw.rw+si-pos-addr
+  AGREEMENT | resumed=False
+[14/32] MP+fence.rw.rw+si
+  HERD_SUPERSET | resumed=False
+[15/32] MP+fence.rw.rw+si1
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[16/32] MP+fence.rw.rw+si127
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[17/32] MP+fence.rw.rw+si15
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[18/32] MP+fence.rw.rw+si3
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[19/32] MP+fence.rw.rw+si31
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[20/32] MP+fence.rw.rw+si63
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[21/32] MP+fence.rw.rw+si7
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[22/32] MP+si+fence.rw.rw
+  HERD_SUPERSET | resumed=False
+[23/32] MP+si1+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[24/32] MP+si127+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[25/32] MP+si15+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[26/32] MP+si3+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[27/32] MP+si31+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[28/32] MP+si63+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[29/32] MP+si7+fence.rw.rw
+  INVALID | resumed=False
+  herd7: Exit code 2 | rmem: None
+[30/32] MP+sis
+  AGREEMENT | resumed=False
+[31/32] S+fence.rw.rw+si-pos-addr
+  HERD_SUPERSET | resumed=False
+[32/32] WRR+2W+sis
+  HERD_SUPERSET | resumed=False
+
+FINAL SUMMARY
+{
+  "total_tests": 32,
+  "valid_comparisons": 14,
+  "invalid_comparisons": 18,
+  "state_disagreements": 8,
+  "observation_disagreements": 5,
+  "classifications": {
+    "HERD_SUPERSET": 7,
+    "RMEM_SUPERSET": 1,
+    "INVALID": 18,
+    "AGREEMENT": 6
+  }
+}

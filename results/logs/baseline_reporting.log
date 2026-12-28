@@ -1,0 +1,20 @@
+Running LB-mixed1...
+  Classification: HERD_SUPERSET
+Running LB-mixed2...
+  Classification: HERD_SUPERSET
+Running LB-mixed2-targeted...
+  Classification: HERD_SUPERSET
+
+EXPERIMENT SUMMARY
+{
+  "total_tests": 3,
+  "valid_comparisons": 3,
+  "invalid_comparisons": 0,
+  "state_disagreements": 3,
+  "observation_disagreements": 2,
+  "classifications": {
+    "HERD_SUPERSET": 3
+  }
+}
+
+Reports generated successfully.
