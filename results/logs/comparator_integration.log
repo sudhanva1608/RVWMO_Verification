@@ -1,0 +1,54 @@
+
+============================================================
+TEST: LB-mixed1
+Valid: True
+Error: None
+Classification: HERD_SUPERSET
+herd7 states: 4
+rmem states: 3
+Common states: 3
+herd-only states: 1
+rmem-only states: 0
+State mismatch: True
+Observation mismatch: True
+
+States reported only by herd7:
+{'0:x5': 1, '1:x1': 0, '1:x10': 0, '1:x5': 1, '1:x9': 1}
+
+States reported only by rmem:
+
+============================================================
+TEST: LB-mixed2
+Valid: True
+Error: None
+Classification: HERD_SUPERSET
+herd7 states: 6
+rmem states: 5
+Common states: 5
+herd-only states: 1
+rmem-only states: 0
+State mismatch: True
+Observation mismatch: False
+
+States reported only by herd7:
+{'0:x5': 1, '1:x7': 1114113, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+
+States reported only by rmem:
+
+============================================================
+TEST: LB-mixed2-targeted
+Valid: True
+Error: None
+Classification: HERD_SUPERSET
+herd7 states: 6
+rmem states: 5
+Common states: 5
+herd-only states: 1
+rmem-only states: 0
+State mismatch: True
+Observation mismatch: True
+
+States reported only by herd7:
+{'0:x5': 1, '1:x7': 1114113, '1:x8': 1114113, '1:x9': 17, '[x]': 1, '[y]': 1114113}
+
+States reported only by rmem:
