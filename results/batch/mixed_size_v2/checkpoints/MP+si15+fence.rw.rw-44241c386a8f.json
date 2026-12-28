@@ -1,0 +1,49 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si15+fence.rw.rw.litmus",
+  "sha256": "9270cc3d8125ae38fd78598abae244882ecb568baaa199f9cfc49a57711e0a50",
+  "timeout": 60,
+  "config_hash": "be7c828b7947edd7930233d4c1f30fe8876b8ce250bae77cf73dd28a691cfa77",
+  "herd": {
+    "tool": "herd7",
+    "test": "MP+si15+fence.rw.rw",
+    "state_count": 0,
+    "states": [],
+    "observation": null,
+    "positive": 0,
+    "negative": 0,
+    "model_runtime": null,
+    "process_runtime": 0.04250589000002947,
+    "valid": false,
+    "error": "Exit code 2"
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "MP+si15+fence.rw.rw",
+    "state_count": 4,
+    "states": [
+      {
+        "1:x5": 0,
+        "1:x7": 0
+      },
+      {
+        "1:x5": 0,
+        "1:x7": 17
+      },
+      {
+        "1:x5": 18,
+        "1:x7": 0
+      },
+      {
+        "1:x5": 18,
+        "1:x7": 17
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": 0.21608,
+    "process_runtime": 0.3127862010001081,
+    "valid": true,
+    "error": null
+  }
+}

@@ -1,0 +1,4 @@
+test,valid,classification,herd_states,rmem_states,common_states,herd_only_count,rmem_only_count,herd_observation,rmem_observation,state_mismatch,observation_mismatch,herd_model_runtime,rmem_model_runtime,herd_process_runtime,rmem_process_runtime,error,herd_error,rmem_error
+LB-mixed1,True,HERD_SUPERSET,4,3,3,1,0,Sometimes,Never,True,True,0.01,1.567245,0.25194673499981945,1.8427439160000176,,,
+LB-mixed2,True,HERD_SUPERSET,6,5,5,1,0,Never,Never,True,False,0.06,6.710632,0.12118009999994683,6.7359346969997205,,,
+LB-mixed3,True,HERD_SUPERSET,4,3,3,1,0,Never,Never,True,False,0.01,0.277765,0.047972527999718295,0.38624382099987997,,,

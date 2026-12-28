@@ -1,0 +1,54 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si-pos-addr.litmus",
+  "sha256": "beba27bcf181c4b0588c05de12f7d30bced4967463fcd8bfc8950f2780bf51b8",
+  "timeout": 60,
+  "config_hash": "a9d72c76a4c78eaabb571d81b18b5ef7081cc339d66d9ecd47d430faf66feb04",
+  "herd": {
+    "tool": "herd7",
+    "test": "MP+fence.rw.rw+si-pos-addr",
+    "state_count": 4,
+    "states": [
+      {
+        "1:x2": 0,
+        "1:x29": 0
+      },
+      {
+        "1:x2": 0,
+        "1:x29": 16
+      },
+      {
+        "1:x2": 1,
+        "1:x29": 0
+      },
+      {
+        "1:x2": 1,
+        "1:x29": 16
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": 0.01,
+    "process_runtime": 0.042213741000068694,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "MP+fence.rw.rw+si-pos-addr",
+    "state_count": 4,
+    "states": [
+      {
+        "1:x2": 0,
+        "1:x29": 0
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": null,
+    "process_runtime": 0.4313492189999124,
+    "valid": false,
+    "error": "State count mismatch: expected 4, parsed 1"
+  }
+}

@@ -1,0 +1,13 @@
+Test MP+si3+fence.rw.rw Allowed
+Memory-writes=
+States 4
+2     :>1:x5=0x0; 1:x7=0x0;  via "2;1;2;0"
+3     :>1:x5=0x0; 1:x7=0x11;  via "0;2;1;0"
+1     *>1:x5=0x12; 1:x7=0x0;  via "1;2;1;0"
+2     :>1:x5=0x12; 1:x7=0x11;  via "0;1;2;0"
+Unhandled exceptions 0
+Ok
+Condition exists (1:x5=0x12 /\ 1:x7=0x0)
+Hash=5f20c28f7935d4bbd19d98c7fdbc365c
+Observation MP+si3+fence.rw.rw Sometimes 1 3
+Runtime: 0.250980 sec

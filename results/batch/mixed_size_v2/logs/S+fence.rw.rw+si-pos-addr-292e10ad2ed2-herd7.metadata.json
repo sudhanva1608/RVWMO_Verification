@@ -1,0 +1,22 @@
+{
+  "tool": "herd7",
+  "test": "S+fence.rw.rw+si-pos-addr",
+  "command": [
+    "opam",
+    "exec",
+    "--switch=default",
+    "--",
+    "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+    "-set-libdir",
+    "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+    "-model",
+    "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+    "-variant",
+    "mixed,SplittedRMW",
+    "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/S+fence.rw.rw+si-pos-addr.litmus"
+  ],
+  "returncode": 0,
+  "runtime": 0.04227484099965295,
+  "timed_out": false,
+  "error": null
+}

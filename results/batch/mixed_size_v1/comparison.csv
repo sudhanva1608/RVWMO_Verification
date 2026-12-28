@@ -1,0 +1,33 @@
+test,valid,classification,herd_states,rmem_states,common_states,herd_only_count,rmem_only_count,herd_observation,rmem_observation,state_mismatch,observation_mismatch,herd_model_runtime,rmem_model_runtime,herd_process_runtime,rmem_process_runtime,error,herd_error,rmem_error
+LB-mixed1,True,HERD_SUPERSET,4,3,3,1,0,Sometimes,Never,True,True,0.01,1.472654,0.1431446239998877,1.7268069460001243,,,
+LB-mixed2,True,HERD_SUPERSET,6,5,5,1,0,Never,Never,True,False,0.05,6.653849,0.10455221099982737,6.902668155999891,,,
+LB-mixed3,True,HERD_SUPERSET,4,3,3,1,0,Never,Never,True,False,0.01,0.362656,0.06373656499999925,0.5638891869998588,,,
+LR-SC-mixed1,True,RMEM_SUPERSET,1,7,1,0,6,Never,Never,True,False,0.0,0.520706,0.04632332300025155,0.6461925429998701,,,
+LR-SC-mixed2,False,INVALID,4,11,,,,Never,Never,,,0.01,1.610711,0.044769887999791536,1.745243887000015,Duplicate normalized states,,
+LB+data+pod-rfi-pos-data+MIX1,False,INVALID,6,5,,,,Sometimes,Never,,,0.04,,0.07190459200000987,3.084072087000095,One or both model results are invalid,,Unsupported state assignment: 1:x8=x
+MIX1,False,INVALID,1,1,,,,Always,Always,,,0.0,,0.04073004499969102,0.27939922099994874,One or both model results are invalid,,"State count mismatch: expected 1, parsed 0"
+MP+fence.rw.rw+[fr-rf]-si1,False,INVALID,0,14,,,,,Sometimes,,,,,0.04089827999996487,1.388532235999719,One or both model results are invalid,Exit code 2,"State count mismatch: expected 14, parsed 8"
+MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1,False,INVALID,4,4,,,,Sometimes,Sometimes,,,0.03,,0.06812497199962309,2.395134340000368,One or both model results are invalid,,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+ctrl-rfi-si-addr,False,INVALID,4,4,,,,Sometimes,Sometimes,,,0.02,,0.056244695000259526,0.9576346339999873,One or both model results are invalid,,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+ctrl-si-rfi-addr,False,INVALID,4,4,,,,Sometimes,Sometimes,,,0.02,,0.05515932999969664,0.9407249599998977,One or both model results are invalid,,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+pos-si1,False,INVALID,0,6,,,,,Sometimes,,,,,0.03843834799999968,0.44440241099982813,One or both model results are invalid,Exit code 2,"State count mismatch: expected 6, parsed 4"
+MP+fence.rw.rw+si-pos-addr,False,INVALID,4,4,,,,Sometimes,Sometimes,,,0.01,,0.042213741000068694,0.4313492189999124,One or both model results are invalid,,"State count mismatch: expected 4, parsed 1"
+MP+fence.rw.rw+si,True,HERD_SUPERSET,4,3,3,1,0,Sometimes,Never,True,True,0.0,0.182822,0.03904037799975413,0.27853589100004683,,,
+MP+fence.rw.rw+si1,False,INVALID,0,4,,,,,Sometimes,,,,,0.03777451999985715,0.29694753400008267,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+si127,False,INVALID,0,4,,,,,Sometimes,,,,,0.049275137999757135,0.31845777800026553,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+si15,False,INVALID,0,4,,,,,Sometimes,,,,,0.04153314999985014,0.309400450999874,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+si3,False,INVALID,0,4,,,,,Sometimes,,,,,0.04246168500003478,0.3110259730001417,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+si31,False,INVALID,0,4,,,,,Sometimes,,,,,0.04330326699982834,0.3475062010002148,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+si63,False,INVALID,0,4,,,,,Sometimes,,,,,0.04174489600018205,0.3248205169998073,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+fence.rw.rw+si7,False,INVALID,0,4,,,,,Sometimes,,,,,0.0421387770002184,0.31040628899972944,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si+fence.rw.rw,True,HERD_SUPERSET,4,3,3,1,0,Sometimes,Never,True,True,0.0,0.165366,0.03868019399988043,0.25916048699991734,,,
+MP+si1+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.041460427999936655,0.3214088250001623,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si127+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.047248243000012735,0.31960415899993677,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si15+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.04150595900000553,0.36305554700038556,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si3+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.04372130700039634,0.3537380430002486,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si31+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.04606733700029508,0.3620172860000821,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si63+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.04720639900006063,0.310995979999916,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+si7+fence.rw.rw,False,INVALID,0,4,,,,,Sometimes,,,,,0.04164912199985338,0.3109019189996616,One or both model results are invalid,Exit code 2,"State count mismatch: expected 4, parsed 2"
+MP+sis,True,AGREEMENT,2,2,2,0,0,Never,Never,False,False,0.0,0.143646,0.04038359700007277,0.23595580399978644,,,
+S+fence.rw.rw+si-pos-addr,True,HERD_SUPERSET,4,3,3,1,0,Sometimes,Never,True,True,0.01,0.293107,0.042340025000157766,0.4008759929997723,,,
+WRR+2W+sis,True,HERD_SUPERSET,19,12,12,7,0,Sometimes,Never,True,True,0.01,0.32139,0.05125453499977084,0.43673439400026837,,,

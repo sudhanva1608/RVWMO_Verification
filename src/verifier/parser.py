@@ -97,7 +97,7 @@ class OutputParser:
                 continue
 
             if execution.tool == "rmem":
-                line = re.sub(r"^\d+\s*:>\s*", "", line)
+                line = re.sub(r"^\d+\s*[:*]>\s*", "", line)
                 line = line.split(" via ", 1)[0]
 
             if not re.match(
