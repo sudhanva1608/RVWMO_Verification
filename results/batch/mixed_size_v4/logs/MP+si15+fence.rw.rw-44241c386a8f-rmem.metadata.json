@@ -1,0 +1,30 @@
+{
+  "tool": "rmem",
+  "test": "MP+si15+fence.rw.rw",
+  "command": [
+    "opam",
+    "exec",
+    "--switch=opam-4.11.2-for-rmem",
+    "--",
+    "rmem",
+    "-model",
+    "flat",
+    "-interactive",
+    "false",
+    "-pp_hex",
+    "true",
+    "-pp_prefer_symbolic_values",
+    "false",
+    "-litmus_test_base_address",
+    "8192",
+    "-eager",
+    "true",
+    "-hash_prune",
+    "true",
+    "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si15+fence.rw.rw.litmus"
+  ],
+  "returncode": 0,
+  "runtime": 0.2751109009996071,
+  "timed_out": false,
+  "error": null
+}

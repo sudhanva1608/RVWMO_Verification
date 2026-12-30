@@ -1,0 +1,123 @@
+[
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus",
+    "comparison": "B_vs_C",
+    "removed": [],
+    "added": [
+      {
+        "1:x10": 0,
+        "1:x5": 1
+      }
+    ]
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus",
+    "comparison": "C_vs_D",
+    "removed": [
+      {
+        "0:x7": 0,
+        "1:x7": 1,
+        "[c]": 0,
+        "[d]": 1
+      },
+      {
+        "0:x7": 0,
+        "1:x7": 1,
+        "[c]": 1,
+        "[d]": 0
+      },
+      {
+        "0:x7": 0,
+        "1:x7": 1,
+        "[c]": 1,
+        "[d]": 1
+      },
+      {
+        "0:x7": 1,
+        "1:x7": 0,
+        "[c]": 0,
+        "[d]": 1
+      },
+      {
+        "0:x7": 1,
+        "1:x7": 0,
+        "[c]": 1,
+        "[d]": 0
+      },
+      {
+        "0:x7": 1,
+        "1:x7": 0,
+        "[c]": 1,
+        "[d]": 1
+      },
+      {
+        "0:x7": 1,
+        "1:x7": 1,
+        "[c]": 0,
+        "[d]": 1
+      },
+      {
+        "0:x7": 1,
+        "1:x7": 1,
+        "[c]": 1,
+        "[d]": 0
+      },
+      {
+        "0:x7": 1,
+        "1:x7": 1,
+        "[c]": 1,
+        "[d]": 1
+      }
+    ],
+    "added": []
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus",
+    "comparison": "C_vs_D",
+    "removed": [
+      {
+        "0:x7": 0,
+        "0:x8": 0,
+        "1:x7": 0,
+        "1:x8": 1,
+        "[x]": 1
+      },
+      {
+        "0:x7": 0,
+        "0:x8": 0,
+        "1:x7": 1,
+        "1:x8": 0,
+        "[x]": 2
+      },
+      {
+        "0:x7": 0,
+        "0:x8": 0,
+        "1:x7": 1,
+        "1:x8": 1,
+        "[x]": 1
+      },
+      {
+        "0:x7": 0,
+        "0:x8": 1,
+        "1:x7": 0,
+        "1:x8": 0,
+        "[x]": 2
+      },
+      {
+        "0:x7": 2,
+        "0:x8": 0,
+        "1:x7": 0,
+        "1:x8": 0,
+        "[x]": 1
+      },
+      {
+        "0:x7": 2,
+        "0:x8": 1,
+        "1:x7": 0,
+        "1:x8": 0,
+        "[x]": 2
+      }
+    ],
+    "added": []
+  }
+]

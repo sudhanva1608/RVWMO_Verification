@@ -1,0 +1,13 @@
+Test ForwardAMO Allowed
+States 3
+0:x5=0; 1:x4=1; 1:x5=0;
+0:x5=0; 1:x4=1; 1:x5=1;
+0:x5=1; 1:x4=1; 1:x5=0;
+No
+Witnesses
+Positive: 0 Negative: 3
+Condition exists (0:x5=1 /\ 1:x5=1 /\ 1:x4=1)
+Observation ForwardAMO Never 0 3
+Time ForwardAMO 0.01
+Hash=2261ce19be75e939167106d8a038d17f
+

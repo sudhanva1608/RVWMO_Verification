@@ -1,0 +1,11 @@
+Test amoswap.w.aq.rl Required
+States 1
+0:x1=0; [x]=1;
+Ok
+Witnesses
+Positive: 1 Negative: 0
+Condition forall (0:x1=0 /\ [x]=1)
+Observation amoswap.w.aq.rl Always 1 0
+Time amoswap.w.aq.rl 0.00
+Hash=ba6f160115e2c7844292236b3ea070cc
+

@@ -1,0 +1,11 @@
+Test LB+data-amoadd-datas Required
+States 1
+[a]=1; [b]=1; [x]=1; [y]=1;
+Ok
+Witnesses
+Positive: 4 Negative: 0
+Condition forall ([x]=1 /\ [y]=1 /\ [a]=1 /\ [b]=1)
+Observation LB+data-amoadd-datas Always 4 0
+Time LB+data-amoadd-datas 0.01
+Hash=d126c7f6529a9f9fd6d332770932da4f
+

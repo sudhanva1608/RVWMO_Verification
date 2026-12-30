@@ -1,0 +1,26 @@
+{
+  "tool": "rmem",
+  "test": "MP+si+fence.rw.rw",
+  "command": [
+    "opam",
+    "exec",
+    "--switch=opam-4.11.2-for-rmem",
+    "--",
+    "rmem",
+    "-model",
+    "flat",
+    "-interactive",
+    "false",
+    "-pp_hex",
+    "true",
+    "-eager",
+    "true",
+    "-hash_prune",
+    "true",
+    "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si+fence.rw.rw.litmus"
+  ],
+  "returncode": 0,
+  "runtime": 0.2117593649999776,
+  "timed_out": false,
+  "error": null
+}

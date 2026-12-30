@@ -1,0 +1,11 @@
+Test LR-SC-diff-loc3 Forbidden
+States 1
+0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0;
+Ok
+Witnesses
+Positive: 1 Negative: 0
+Condition ~exists ([x]=1 /\ [y]=1 /\ 0:x5=0 /\ 0:x8=0 /\ 1:x5=0 /\ 1:x8=0)
+Observation LR-SC-diff-loc3 Never 0 1
+Time LR-SC-diff-loc3 0.00
+Hash=6442e71e4ab00f14bf84008228ca61fa
+

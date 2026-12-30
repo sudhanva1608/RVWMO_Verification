@@ -1,0 +1,17 @@
+Test SWAP-LR-SC+FULL Required
+States 7
+0:x7=0; 0:x8=0; 1:x7=0; 1:x8=1; [x]=1;
+0:x7=0; 0:x8=0; 1:x7=1; 1:x8=0; [x]=2;
+0:x7=0; 0:x8=0; 1:x7=1; 1:x8=1; [x]=1;
+0:x7=0; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;
+0:x7=0; 0:x8=1; 1:x7=0; 1:x8=1; [x]=0;
+0:x7=2; 0:x8=0; 1:x7=0; 1:x8=0; [x]=1;
+0:x7=2; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;
+Ok
+Witnesses
+Positive: 7 Negative: 0
+Condition forall ([x]=1 /\ 1:x7=0 /\ 0:x7=2 \/ 0:x7=0 /\ [x]=2 /\ 1:x7=1 \/ not (0:x8=0) \/ not (1:x8=0))
+Observation SWAP-LR-SC+FULL Always 7 0
+Time SWAP-LR-SC+FULL 0.02
+Hash=a8cf3f2bc46a0f7ca32246ac29f09572
+

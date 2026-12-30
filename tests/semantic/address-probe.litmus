@@ -1,0 +1,11 @@
+RISCV AddressProbe
+{
+uint64_t x=0;
+uint64_t y=0;
+0:x5=x;
+0:x6=y;
+}
+P0          ;
+ori x7,x5,0 ;
+ori x8,x6,0 ;
+exists (0:x7=0 /\ 0:x8=0)

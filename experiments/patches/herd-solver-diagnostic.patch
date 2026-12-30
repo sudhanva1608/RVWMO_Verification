@@ -1,0 +1,39 @@
+--- external/herdtools7-experimental/herd/mem.ml	2026-12-08 15:01:59.000000000 +0000
++++ external/herdtools7-diagnostic/herd/mem.ml	2026-12-30 08:27:39.056499798 +0000
+@@ -1806,10 +1806,16 @@
+ 
+     let solve_mem test es rfm cns kont res =
+       try
+-        if mixed && not C.debug.Debug_herd.mixed then solve_mem_mixed test es rfm cns kont res
+-        else solve_mem_non_mixed  test es rfm cns kont res
++        if mixed && not C.debug.Debug_herd.mixed then begin
++          eprintf "[RVWMO_DIAG] MEM_MIXED_ATTEMPT\n%!" ;
++          solve_mem_mixed test es rfm cns kont res
++        end else begin
++          eprintf "[RVWMO_DIAG] MEM_NON_MIXED_DIRECT\n%!" ;
++          solve_mem_non_mixed test es rfm cns kont res
++        end
+       with
+       | CannotSca ->
++         eprintf "[RVWMO_DIAG] MEM_FALLBACK\n%!" ;
+          solve_mem_non_mixed test es rfm cns kont res
+ 
+ 
+@@ -2248,11 +2254,15 @@
+ 
+     let all_finals test wanted_final_values es =
+       try
+-        if mixed && not C.debug.Debug_herd.mixed then
++        if mixed && not C.debug.Debug_herd.mixed then begin
++          eprintf "[RVWMO_DIAG] FINALS_MIXED_ATTEMPT\n%!" ;
+           all_finals_mixed test es
+-        else
++        end else begin
++          eprintf "[RVWMO_DIAG] FINALS_NON_MIXED_DIRECT\n%!" ;
+           all_finals_non_mixed test wanted_final_values es
++        end
+       with CannotSca ->
++        eprintf "[RVWMO_DIAG] FINALS_FALLBACK\n%!" ;
+         all_finals_non_mixed test wanted_final_values es
+ 
+     let some_same_rf_rmw rfm rmw =

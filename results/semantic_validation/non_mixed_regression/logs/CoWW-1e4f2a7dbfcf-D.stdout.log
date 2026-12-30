@@ -1,0 +1,11 @@
+Test CoWW Allowed
+States 1
+[x]=2;
+No
+Witnesses
+Positive: 0 Negative: 1
+Condition exists (not ([x]=2))
+Observation CoWW Never 0 1
+Time CoWW 0.00
+Hash=03dceb1df454c966f652cda642fec8ac
+

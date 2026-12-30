@@ -1,0 +1,16 @@
+Test MP+fence.rw.rw+pos-si1 Allowed
+States 6
+1:x2=0; 1:x3=0;
+1:x2=0; 1:x3=17;
+1:x2=0; 1:x3=4608;
+1:x2=0; 1:x3=4625;
+1:x2=18; 1:x3=4608;
+1:x2=18; 1:x3=4625;
+Ok
+Witnesses
+Positive: 1 Negative: 5
+Condition exists (1:x2=18 /\ 1:x3=4608)
+Observation MP+fence.rw.rw+pos-si1 Sometimes 1 5
+Time MP+fence.rw.rw+pos-si1 0.00
+Hash=ce4a16cd1a074ed882b6d8399e25a55d
+

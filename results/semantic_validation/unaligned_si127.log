@@ -1,0 +1,14 @@
+Test MP+fence.rw.rw+si127 Allowed
+States 4
+1:x2=0;
+1:x2=17;
+1:x2=4608;
+1:x2=4625;
+Ok
+Witnesses
+Positive: 1 Negative: 3
+Condition exists (1:x2=4608)
+Observation MP+fence.rw.rw+si127 Sometimes 1 3
+Time MP+fence.rw.rw+si127 0.03
+Hash=3703d4c7913cc070fe2827ce99316f7e
+

@@ -1,0 +1,11 @@
+Test AddressProbe Allowed
+States 1
+0:x7=x; 0:x8=y;
+No
+Witnesses
+Positive: 0 Negative: 1
+Condition exists (0:x7=0 /\ 0:x8=0)
+Observation AddressProbe Never 0 1
+Time AddressProbe 0.01
+Hash=3b786ebbb0ebdff7bbba466bad1942a9
+

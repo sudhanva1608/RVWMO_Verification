@@ -1,0 +1,13 @@
+Test LB+mixed1 Allowed
+Memory-writes=
+States 3
+3     :>0:x5=0x0; 1:x1=0x0; 1:x5=0x0; 1:x9=0x1; 1:x10=0x0;  via "0;1;0;1;0;0;0;1;0"
+1     :>0:x5=0x0; 1:x1=0x0; 1:x5=0x1; 1:x9=0x1; 1:x10=0x0;  via "0;0;1;0;0;0;0;1;0"
+1     :>0:x5=0x1; 1:x1=0x0; 1:x5=0x0; 1:x9=0x1; 1:x10=0x0;  via "1;1;0;0;1;2;1;0;0"
+Unhandled exceptions 0
+
+No (allowed not found)
+Condition exists (0:x5=0x1 /\ 1:x1=0x0 /\ 1:x5=0x1 /\ 1:x9=0x1 /\ 1:x10=0x0)
+Hash=386f78b3a0ebe4a1a4b3727950575e2f
+Observation LB+mixed1 Never 0 3
+Runtime: 0.856330 sec

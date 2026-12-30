@@ -1,0 +1,7 @@
+{
+  "herd_variants": "mixed,SplittedRMW,unaligned",
+  "rmem_model": "flat",
+  "timeout_seconds": 60,
+  "resume": false,
+  "purpose": "Exploratory unaligned evaluation"
+}

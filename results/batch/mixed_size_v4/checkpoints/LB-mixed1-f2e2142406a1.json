@@ -1,0 +1,83 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/HAND/LB-mixed1.litmus",
+  "sha256": "5782b591f78eb6cb51c8810813bcf3ce030e547992278ef55f23c33573eca96b",
+  "timeout": 60,
+  "config_hash": "6cea87842a594f3c48b7a47d2c6511a328585ca44b66af09e250e19adffe1a48",
+  "herd": {
+    "tool": "herd7",
+    "test": "LB-mixed1",
+    "state_count": 4,
+    "states": [
+      {
+        "0:x5": 0,
+        "1:x1": 0,
+        "1:x5": 0,
+        "1:x9": 1,
+        "1:x10": 0
+      },
+      {
+        "0:x5": 0,
+        "1:x1": 0,
+        "1:x5": 1,
+        "1:x9": 1,
+        "1:x10": 0
+      },
+      {
+        "0:x5": 1,
+        "1:x1": 0,
+        "1:x5": 0,
+        "1:x9": 1,
+        "1:x10": 0
+      },
+      {
+        "0:x5": 1,
+        "1:x1": 0,
+        "1:x5": 1,
+        "1:x9": 1,
+        "1:x10": 0
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": 0.01,
+    "process_runtime": 0.09479765900050552,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "LB-mixed1",
+    "state_count": 3,
+    "states": [
+      {
+        "0:x5": 0,
+        "1:x1": 0,
+        "1:x5": 0,
+        "1:x9": 1,
+        "1:x10": 0
+      },
+      {
+        "0:x5": 0,
+        "1:x1": 0,
+        "1:x5": 1,
+        "1:x9": 1,
+        "1:x10": 0
+      },
+      {
+        "0:x5": 1,
+        "1:x1": 0,
+        "1:x5": 0,
+        "1:x9": 1,
+        "1:x10": 0
+      }
+    ],
+    "observation": "Never",
+    "positive": 0,
+    "negative": 3,
+    "model_runtime": 0.925879,
+    "process_runtime": 1.0022395050000341,
+    "valid": true,
+    "error": null
+  }
+}

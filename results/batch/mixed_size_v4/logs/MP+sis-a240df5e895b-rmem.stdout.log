@@ -1,0 +1,12 @@
+Test MP+sis Allowed
+Memory-writes=
+States 2
+1     :>1:x2=0x0;  via "1;0"
+1     :>1:x2=0x1110;  via "0;1"
+Unhandled exceptions 0
+
+No (allowed not found)
+Condition exists (1:x2=0x1100)
+Hash=aae4336d829e866bb9aebab9adf1fb14
+Observation MP+sis Never 0 2
+Runtime: 0.129561 sec

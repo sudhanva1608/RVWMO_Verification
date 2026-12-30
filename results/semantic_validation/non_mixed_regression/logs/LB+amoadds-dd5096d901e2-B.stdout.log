@@ -1,0 +1,11 @@
+Test LB+amoadds Required
+States 1
+[x]=2; [y]=2;
+Ok
+Witnesses
+Positive: 4 Negative: 0
+Condition forall ([x]=2 /\ [y]=2)
+Observation LB+amoadds Always 4 0
+Time LB+amoadds 0.02
+Hash=f6bee558824aeca1abeb000a667e57d9
+

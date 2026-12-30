@@ -1,0 +1,13 @@
+Test CoRR Allowed
+States 3
+1:x5=0; 1:x7=0; [x]=1;
+1:x5=0; 1:x7=1; [x]=1;
+1:x5=1; 1:x7=1; [x]=1;
+No
+Witnesses
+Positive: 0 Negative: 3
+Condition exists (not ([x]=1 /\ (1:x5=0 /\ (1:x7=0 \/ 1:x7=1) \/ 1:x5=1 /\ 1:x7=1)))
+Observation CoRR Never 0 3
+Time CoRR 0.00
+Hash=f663b0ae4d45ce4e6fbbddc9a87143d1
+

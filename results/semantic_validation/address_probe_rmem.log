@@ -1,0 +1,11 @@
+Test AddressProbe Allowed
+Memory-writes=
+States 1
+1     :>0:x7=x; 0:x8=y;  via ""
+Unhandled exceptions 0
+
+No (allowed not found)
+Condition exists (0:x7=0x0 /\ 0:x8=0x0)
+Hash=8b0b81f9800464ef81b5ffa17bf11139
+Observation AddressProbe Never 0 1
+Runtime: 0.183265 sec

@@ -1,0 +1,14 @@
+Test S+fence.rw.rw+si-pos-addr Allowed
+States 4
+1:x29=0; [x]=1;
+1:x29=0; [x]=2;
+1:x29=16; [x]=1;
+1:x29=16; [x]=2;
+Ok
+Witnesses
+Positive: 1 Negative: 3
+Condition exists ([x]=2 /\ 1:x29=16)
+Observation S+fence.rw.rw+si-pos-addr Sometimes 1 3
+Time S+fence.rw.rw+si-pos-addr 0.01
+Hash=dbce21d487d298154d260678623e4f04
+

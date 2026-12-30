@@ -1,0 +1,23 @@
+{
+  "base_config_hash": "62ce806009a83e5b7921d267a8662e60ab0b967a128edc7435960142bae1fbc3",
+  "comparison_mode": "unique_observable_states",
+  "herd_variants": "mixed,SplittedRMW,unaligned",
+  "resume": false,
+  "rmem_base_address": 8192,
+  "rmem_eager": true,
+  "rmem_hash_prune": true,
+  "rmem_model": "flat",
+  "rmem_prefer_symbolic_values": false,
+  "source_checksums": {
+    "/home/jarvis/research/RVWMO_Verification/scripts/run_v4_experiment.py": "c6fca5650c6ad7267e021154b17b10b8326ac8f6d6dc93691c27ff616bf5f739",
+    "scripts/run_unaligned_experiment.py": "95697731ea5e5bb6ed528e6b2b0ae6542ec440f23583c24d6ec29644ebb76425",
+    "src/verifier/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/verifier/batch.py": "203e46a86deab2d0fbce9ee16805613d52a817565e13f5f1a9f8ca35d568c662",
+    "src/verifier/comparator.py": "73be1101ef0cceb3c5d1dc608603b3c27c00d0c67026cce20412cecc57dd8cf9",
+    "src/verifier/parser.py": "e584ba8dcf5c6837c70c7a21389c06787b203dcc240f7a516fabd12c27f288a3",
+    "src/verifier/reporter.py": "16c3ce32d4a68b56a4edc21c7dae91c8f7706ec06681a1d3ca78b8ed756b6ecc",
+    "src/verifier/runner.py": "582f0b35a36b8b0bcb6438e2adc7b00acbf7c9ba1d7426fb7096cbc6789a694a",
+    "src/verifier/tools.py": "5df6fca6cc1c0352f61cbb8d3792fb69dc9e1e578765a3e9f66e68894161e2eb"
+  },
+  "timeout_seconds": 60
+}
