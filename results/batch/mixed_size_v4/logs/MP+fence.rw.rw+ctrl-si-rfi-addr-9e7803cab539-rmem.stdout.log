@@ -1,0 +1,13 @@
+Test MP+fence.rw.rw+ctrl-si-rfi-addr Allowed
+Memory-writes=
+States 4
+3     :>1:x5=0x0; 1:x9=0x1; 1:x11=0x0;  via "1;1;3;1;0;0"
+6     :>1:x5=0x0; 1:x9=0x1; 1:x11=0x1;  via "0;1;0;1;3;0"
+1     *>1:x5=0x1; 1:x9=0x1; 1:x11=0x0;  via "2;2;0;0;1;0"
+2     :>1:x5=0x1; 1:x9=0x1; 1:x11=0x1;  via "0;0;1;0;3;0"
+Unhandled exceptions 0
+Ok
+Condition exists (1:x5=0x1 /\ 1:x9=0x1 /\ 1:x11=0x0)
+Hash=d21b4a7a3b8f3e4a6d14e34b67807799
+Observation MP+fence.rw.rw+ctrl-si-rfi-addr Sometimes 1 3
+Runtime: 0.701335 sec

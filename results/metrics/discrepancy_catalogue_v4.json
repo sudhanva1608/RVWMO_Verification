@@ -1,0 +1,321 @@
+[
+  {
+    "test": "LB-mixed1",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 4,
+    "rmem_reported_states": 3,
+    "common_states": 3,
+    "herd_only_states": [
+      {
+        "0:x5": 1,
+        "1:x1": 0,
+        "1:x10": 0,
+        "1:x5": 1,
+        "1:x9": 1
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": true,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "LB-mixed2",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 6,
+    "rmem_reported_states": 5,
+    "common_states": 5,
+    "herd_only_states": [
+      {
+        "0:x5": 1,
+        "1:x7": 1114113,
+        "1:x8": 1114113,
+        "1:x9": 17,
+        "[x]": 1,
+        "[y]": 1114113
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": false,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "LB-mixed3",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 4,
+    "rmem_reported_states": 3,
+    "common_states": 3,
+    "herd_only_states": [
+      {
+        "0:x5": 1,
+        "1:x7": 0,
+        "1:x8": 1,
+        "1:x9": 0,
+        "[x]": 1,
+        "[y]": 1
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": false,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "LR-SC-mixed1",
+    "classification": "RMEM_SUPERSET",
+    "herd_reported_states": 1,
+    "rmem_reported_states": 7,
+    "common_states": 1,
+    "herd_only_states": [],
+    "rmem_only_states": [
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 1
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 1,
+        "1:x8": 0,
+        "[x]": 4294967297
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 1,
+        "1:x8": 1,
+        "[x]": 1
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967296
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967297
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967296
+      }
+    ],
+    "observation_mismatch": false,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "LR-SC-mixed2",
+    "classification": "RMEM_SUPERSET",
+    "herd_reported_states": 4,
+    "rmem_reported_states": 11,
+    "common_states": 2,
+    "herd_only_states": [],
+    "rmem_only_states": [
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 4294967297,
+        "[y]": 1,
+        "[z]": 0
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 1,
+        "1:x8": 0,
+        "[x]": 4294967297,
+        "[y]": 1,
+        "[z]": 1
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 0,
+        "1:x5": 1,
+        "1:x8": 1,
+        "[x]": 4294967297,
+        "[y]": 1,
+        "[z]": 0
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967297,
+        "[y]": 0,
+        "[z]": 1
+      },
+      {
+        "0:x5": 0,
+        "0:x8": 1,
+        "1:x5": 1,
+        "1:x8": 0,
+        "[x]": 4294967297,
+        "[y]": 0,
+        "[z]": 1
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967297,
+        "[y]": 1,
+        "[z]": 1
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 0,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 4294967297,
+        "[y]": 1,
+        "[z]": 0
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 0,
+        "[x]": 4294967297,
+        "[y]": 0,
+        "[z]": 1
+      },
+      {
+        "0:x5": 4294967296,
+        "0:x8": 1,
+        "1:x5": 0,
+        "1:x8": 1,
+        "[x]": 4294967297,
+        "[y]": 0,
+        "[z]": 0
+      }
+    ],
+    "observation_mismatch": false,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "LB+data+pod-rfi-pos-data+MIX1",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 6,
+    "rmem_reported_states": 5,
+    "common_states": 5,
+    "herd_only_states": [
+      {
+        "0:x5": 1,
+        "1:x5": 16,
+        "1:x8": 4368,
+        "1:x9": 17,
+        "[y]": 4368
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": true,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "MP+fence.rw.rw+si",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 4,
+    "rmem_reported_states": 3,
+    "common_states": 3,
+    "herd_only_states": [
+      {
+        "1:x2": 4352
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": true,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "MP+si+fence.rw.rw",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 4,
+    "rmem_reported_states": 3,
+    "common_states": 3,
+    "herd_only_states": [
+      {
+        "1:x5": 17,
+        "1:x7": 0
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": true,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "S+fence.rw.rw+si-pos-addr",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 4,
+    "rmem_reported_states": 3,
+    "common_states": 3,
+    "herd_only_states": [
+      {
+        "1:x29": 16,
+        "[x]": 2
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": true,
+    "validation_status": "CANDIDATE"
+  },
+  {
+    "test": "WRR+2W+sis",
+    "classification": "HERD_SUPERSET",
+    "herd_reported_states": 19,
+    "rmem_reported_states": 12,
+    "common_states": 12,
+    "herd_only_states": [
+      {
+        "1:x2": 0,
+        "1:x3": 32,
+        "[x]": 4384
+      },
+      {
+        "1:x2": 0,
+        "1:x3": 4384,
+        "[x]": 4368
+      },
+      {
+        "1:x2": 32,
+        "1:x3": 32,
+        "[x]": 4384
+      },
+      {
+        "1:x2": 32,
+        "1:x3": 4384,
+        "[x]": 4368
+      },
+      {
+        "1:x2": 32,
+        "1:x3": 4384,
+        "[x]": 4384
+      },
+      {
+        "1:x2": 4384,
+        "1:x3": 4368,
+        "[x]": 4368
+      },
+      {
+        "1:x2": 4384,
+        "1:x3": 4384,
+        "[x]": 4368
+      }
+    ],
+    "rmem_only_states": [],
+    "observation_mismatch": true,
+    "validation_status": "CANDIDATE"
+  }
+]

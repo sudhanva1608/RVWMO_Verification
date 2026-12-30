@@ -1,0 +1,24 @@
+Test MP+fence.rw.rw+[fr-rf]-si1 Allowed
+States 14
+1:x2=0; 1:x3=0;
+1:x2=0; 1:x3=17;
+1:x2=0; 1:x3=4608;
+1:x2=0; 1:x3=4625;
+1:x2=0; 1:x3=8704;
+1:x2=0; 1:x3=8721;
+1:x2=18; 1:x3=4608;
+1:x2=18; 1:x3=4625;
+1:x2=18; 1:x3=8704;
+1:x2=18; 1:x3=8721;
+1:x2=34; 1:x3=4608;
+1:x2=34; 1:x3=4625;
+1:x2=34; 1:x3=8704;
+1:x2=34; 1:x3=8721;
+Ok
+Witnesses
+Positive: 1 Negative: 23
+Condition exists (1:x2=18 /\ 1:x3=8704)
+Observation MP+fence.rw.rw+[fr-rf]-si1 Sometimes 1 23
+Time MP+fence.rw.rw+[fr-rf]-si1 0.01
+Hash=22933e991483ebf22bad8e643f5a843a
+

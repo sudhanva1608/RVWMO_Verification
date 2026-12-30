@@ -1,0 +1,78 @@
+[1/32] LB-mixed1
+  HERD_SUPERSET | resumed=False
+[2/32] LB-mixed2
+  HERD_SUPERSET | resumed=False
+[3/32] LB-mixed3
+  HERD_SUPERSET | resumed=False
+[4/32] LR-SC-mixed1
+  RMEM_SUPERSET | resumed=False
+[5/32] LR-SC-mixed2
+  RMEM_SUPERSET | resumed=False
+[6/32] LB+data+pod-rfi-pos-data+MIX1
+  HERD_SUPERSET | resumed=False
+[7/32] MIX1
+  AGREEMENT | resumed=False
+[8/32] MP+fence.rw.rw+[fr-rf]-si1
+  AGREEMENT | resumed=False
+[9/32] MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1
+  AGREEMENT | resumed=False
+[10/32] MP+fence.rw.rw+ctrl-rfi-si-addr
+  AGREEMENT | resumed=False
+[11/32] MP+fence.rw.rw+ctrl-si-rfi-addr
+  AGREEMENT | resumed=False
+[12/32] MP+fence.rw.rw+pos-si1
+  AGREEMENT | resumed=False
+[13/32] MP+fence.rw.rw+si-pos-addr
+  AGREEMENT | resumed=False
+[14/32] MP+fence.rw.rw+si
+  HERD_SUPERSET | resumed=False
+[15/32] MP+fence.rw.rw+si1
+  AGREEMENT | resumed=False
+[16/32] MP+fence.rw.rw+si127
+  AGREEMENT | resumed=False
+[17/32] MP+fence.rw.rw+si15
+  AGREEMENT | resumed=False
+[18/32] MP+fence.rw.rw+si3
+  AGREEMENT | resumed=False
+[19/32] MP+fence.rw.rw+si31
+  AGREEMENT | resumed=False
+[20/32] MP+fence.rw.rw+si63
+  AGREEMENT | resumed=False
+[21/32] MP+fence.rw.rw+si7
+  AGREEMENT | resumed=False
+[22/32] MP+si+fence.rw.rw
+  HERD_SUPERSET | resumed=False
+[23/32] MP+si1+fence.rw.rw
+  AGREEMENT | resumed=False
+[24/32] MP+si127+fence.rw.rw
+  AGREEMENT | resumed=False
+[25/32] MP+si15+fence.rw.rw
+  AGREEMENT | resumed=False
+[26/32] MP+si3+fence.rw.rw
+  AGREEMENT | resumed=False
+[27/32] MP+si31+fence.rw.rw
+  AGREEMENT | resumed=False
+[28/32] MP+si63+fence.rw.rw
+  AGREEMENT | resumed=False
+[29/32] MP+si7+fence.rw.rw
+  AGREEMENT | resumed=False
+[30/32] MP+sis
+  AGREEMENT | resumed=False
+[31/32] S+fence.rw.rw+si-pos-addr
+  HERD_SUPERSET | resumed=False
+[32/32] WRR+2W+sis
+  HERD_SUPERSET | resumed=False
+
+FINAL SUMMARY
+{
+  "total_tests": 32,
+  "valid_comparisons": 32,
+  "invalid_comparisons": 0,
+  "state_disagreements": 10,
+  "observation_disagreements": 6,
+  "classifications": {
+    "HERD_SUPERSET": 8,
+    "RMEM_SUPERSET": 2,
+    "AGREEMENT": 22
+  }
+}

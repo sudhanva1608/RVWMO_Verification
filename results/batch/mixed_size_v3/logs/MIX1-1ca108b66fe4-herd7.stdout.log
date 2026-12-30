@@ -1,0 +1,11 @@
+Test MIX1 Allowed
+States 1
+0:x4=320999696;
+Ok
+Witnesses
+Positive: 1 Negative: 0
+Condition exists (0:x4=320999696)
+Observation MIX1 Always 1 0
+Time MIX1 0.00
+Hash=f7fe014f8885e7c608e531c2dd967b2a
+

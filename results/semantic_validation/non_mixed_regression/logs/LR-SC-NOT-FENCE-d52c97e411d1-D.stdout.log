@@ -1,0 +1,13 @@
+Test LR-SC-NOT-FENCE Allowed
+States 3
+0:x7=0; 1:x7=1; [c]=0; [d]=0;
+0:x7=1; 1:x7=0; [c]=0; [d]=0;
+0:x7=1; 1:x7=1; [c]=0; [d]=0;
+No
+Witnesses
+Positive: 0 Negative: 3
+Condition exists ([c]=1 /\ [d]=1 /\ 0:x7=0 /\ 1:x7=0)
+Observation LR-SC-NOT-FENCE Never 0 3
+Time LR-SC-NOT-FENCE 0.01
+Hash=544838a0d1533238e14999b6643fd779
+

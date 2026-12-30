@@ -1,0 +1,10 @@
+Test SWAP-LR-SC Required
+States 0
+Ok
+Witnesses
+Positive: 0 Negative: 0
+Condition forall ([x]=1 /\ 1:x7=0 /\ 0:x7=2 \/ 0:x7=0 /\ [x]=2 /\ 1:x7=1)
+Observation SWAP-LR-SC Never 0 0
+Time SWAP-LR-SC 0.00
+Hash=b854653b4d145793cc8945d971529393
+

@@ -1,0 +1,66 @@
+{
+  "test": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si1+fence.rw.rw.litmus",
+  "sha256": "96e630fae5a9602a0d4316b68c848a87d2bd36112653263d1d0432bd563c3734",
+  "timeout": 60,
+  "config_hash": "6cea87842a594f3c48b7a47d2c6511a328585ca44b66af09e250e19adffe1a48",
+  "herd": {
+    "tool": "herd7",
+    "test": "MP+si1+fence.rw.rw",
+    "state_count": 4,
+    "states": [
+      {
+        "1:x5": 0,
+        "1:x7": 0
+      },
+      {
+        "1:x5": 0,
+        "1:x7": 17
+      },
+      {
+        "1:x5": 18,
+        "1:x7": 0
+      },
+      {
+        "1:x5": 18,
+        "1:x7": 17
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": 0.0,
+    "process_runtime": 0.03560079999988375,
+    "valid": true,
+    "error": null
+  },
+  "rmem": {
+    "tool": "rmem",
+    "test": "MP+si1+fence.rw.rw",
+    "state_count": 4,
+    "states": [
+      {
+        "1:x5": 0,
+        "1:x7": 0
+      },
+      {
+        "1:x5": 0,
+        "1:x7": 17
+      },
+      {
+        "1:x5": 18,
+        "1:x7": 0
+      },
+      {
+        "1:x5": 18,
+        "1:x7": 17
+      }
+    ],
+    "observation": "Sometimes",
+    "positive": 1,
+    "negative": 3,
+    "model_runtime": 0.185278,
+    "process_runtime": 0.2647975059999226,
+    "valid": true,
+    "error": null
+  }
+}

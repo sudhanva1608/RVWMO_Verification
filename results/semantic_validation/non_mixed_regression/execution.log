@@ -1,0 +1,57 @@
+[1/24] external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[2/24] external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[3/24] external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[4/24] external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[5/24] external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[6/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[7/24] external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[8/24] external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[9/24] external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[10/24] external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[11/24] external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[12/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[13/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[14/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus
+  A/B: AGREEMENT | A/C: STATE_MISMATCH | A/D: STATE_MISMATCH
+[15/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[16/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[17/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[18/24] external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[19/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: STATE_MISMATCH
+[20/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[21/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[22/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: AGREEMENT
+[23/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: INVALID
+[24/24] external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus
+  A/B: AGREEMENT | A/C: AGREEMENT | A/D: STATE_MISMATCH
+
+REGRESSION SUMMARY
+Tests: 24
+Executions: 96
+A_vs_B {'AGREEMENT': 24}
+A_vs_C {'AGREEMENT': 23, 'STATE_MISMATCH': 1}
+A_vs_D {'AGREEMENT': 20, 'STATE_MISMATCH': 3, 'INVALID': 1}
+B_vs_C {'AGREEMENT': 23, 'STATE_MISMATCH': 1}
+C_vs_D {'AGREEMENT': 21, 'STATE_MISMATCH': 2, 'INVALID': 1}

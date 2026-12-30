@@ -1,0 +1,13 @@
+Test AMO-FENCE Forbidden
+States 3
+0:x7=0; 1:x7=1;
+0:x7=1; 1:x7=0;
+0:x7=1; 1:x7=1;
+Ok
+Witnesses
+Positive: 3 Negative: 0
+Condition ~exists (0:x7=0 /\ 1:x7=0)
+Observation AMO-FENCE Never 0 3
+Time AMO-FENCE 0.02
+Hash=1067b69e237d22fb7cf8514e358a5a42
+

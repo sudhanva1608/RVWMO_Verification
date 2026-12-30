@@ -1,0 +1,10 @@
+Test MIX1 Allowed
+Memory-writes=
+States 1
+3     *>0:x4=0x13221110;  via "0;0;2"
+Unhandled exceptions 0
+Ok
+Condition exists (0:x4=0x13221110)
+Hash=59461001ef16533b1942aeba38b1a778
+Observation MIX1 Always 1 0
+Runtime: 0.161177 sec

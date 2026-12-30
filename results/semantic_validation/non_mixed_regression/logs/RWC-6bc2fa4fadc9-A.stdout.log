@@ -1,0 +1,18 @@
+Test RWC Allowed
+States 8
+1:x5=0; 1:x7=0; 2:x7=0;
+1:x5=0; 1:x7=0; 2:x7=1;
+1:x5=0; 1:x7=1; 2:x7=0;
+1:x5=0; 1:x7=1; 2:x7=1;
+1:x5=1; 1:x7=0; 2:x7=0;
+1:x5=1; 1:x7=0; 2:x7=1;
+1:x5=1; 1:x7=1; 2:x7=0;
+1:x5=1; 1:x7=1; 2:x7=1;
+Ok
+Witnesses
+Positive: 1 Negative: 7
+Condition exists (1:x5=1 /\ 1:x7=0 /\ 2:x7=0)
+Observation RWC Sometimes 1 7
+Time RWC 0.01
+Hash=da9c5fceaf7d5f5797ccdc90433d7a33
+

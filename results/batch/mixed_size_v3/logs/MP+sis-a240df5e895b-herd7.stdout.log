@@ -1,0 +1,12 @@
+Test MP+sis Allowed
+States 2
+1:x2=0;
+1:x2=4368;
+No
+Witnesses
+Positive: 0 Negative: 2
+Condition exists (1:x2=4352)
+Observation MP+sis Never 0 2
+Time MP+sis 0.00
+Hash=7cc0571ed8ddaabf13f543c488544729
+

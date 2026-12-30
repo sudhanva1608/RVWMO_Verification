@@ -1,0 +1,5771 @@
+[
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.43667268099989087,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.43667268099989087,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.1309249999999338,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.1309249999999338,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.053945216000101937,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.053945216000101937,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.051668886000015846,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.051668886000015846,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.2157845100000486,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.2157845100000486,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.05117729900007362,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05117729900007362,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.05214421099981337,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05214421099981337,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.051379859000007855,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.051379859000007855,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.21555898799988427,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.21555898799988427,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.04954654099992695,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.04954654099992695,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.05006920599998921,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05006920599998921,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/BASIC_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.050069896999957564,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.050069896999957564,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoRR Allowed\nStates 3\n1:x5=0; 1:x7=0; [x]=1;\n1:x5=0; 1:x7=1; [x]=1;\n1:x5=1; 1:x7=1; [x]=1;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (not ([x]=1 /\\ (1:x5=0 /\\ (1:x7=0 \\/ 1:x7=1) \\/ 1:x5=1 /\\ 1:x7=1)))\nObservation CoRR Never 0 3\nTime CoRR 0.00\nHash=f663b0ae4d45ce4e6fbbddc9a87143d1\n\n",
+      "stderr": "",
+      "runtime": 0.2056501299998672,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "state_count": 3,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "[x]": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "[x]": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "[x]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.0,
+      "process_runtime": 0.2056501299998672,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoRR Allowed\nStates 3\n1:x5=0; 1:x7=0; [x]=1;\n1:x5=0; 1:x7=1; [x]=1;\n1:x5=1; 1:x7=1; [x]=1;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (not ([x]=1 /\\ (1:x5=0 /\\ (1:x7=0 \\/ 1:x7=1) \\/ 1:x5=1 /\\ 1:x7=1)))\nObservation CoRR Never 0 3\nTime CoRR 0.00\nHash=f663b0ae4d45ce4e6fbbddc9a87143d1\n\n",
+      "stderr": "",
+      "runtime": 0.050284475000125894,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "state_count": 3,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "[x]": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "[x]": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "[x]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.0,
+      "process_runtime": 0.050284475000125894,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoRR Allowed\nStates 3\n1:x5=0; 1:x7=0; [x]=1;\n1:x5=0; 1:x7=1; [x]=1;\n1:x5=1; 1:x7=1; [x]=1;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (not ([x]=1 /\\ (1:x5=0 /\\ (1:x7=0 \\/ 1:x7=1) \\/ 1:x5=1 /\\ 1:x7=1)))\nObservation CoRR Never 0 3\nTime CoRR 0.00\nHash=f663b0ae4d45ce4e6fbbddc9a87143d1\n\n",
+      "stderr": "",
+      "runtime": 0.0495982309998908,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "state_count": 3,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "[x]": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "[x]": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "[x]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.0,
+      "process_runtime": 0.0495982309998908,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoRR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoRR Allowed\nStates 3\n1:x5=0; 1:x7=0; [x]=1;\n1:x5=0; 1:x7=1; [x]=1;\n1:x5=1; 1:x7=1; [x]=1;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (not ([x]=1 /\\ (1:x5=0 /\\ (1:x7=0 \\/ 1:x7=1) \\/ 1:x5=1 /\\ 1:x7=1)))\nObservation CoRR Never 0 3\nTime CoRR 0.01\nHash=f663b0ae4d45ce4e6fbbddc9a87143d1\n\n",
+      "stderr": "",
+      "runtime": 0.050693474000127026,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoRR",
+      "state_count": 3,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "[x]": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "[x]": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "[x]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.050693474000127026,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWW Allowed\nStates 1\n[x]=2;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists (not ([x]=2))\nObservation CoWW Never 0 1\nTime CoWW 0.00\nHash=03dceb1df454c966f652cda642fec8ac\n\n",
+      "stderr": "",
+      "runtime": 0.1953629270001329,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.1953629270001329,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWW Allowed\nStates 1\n[x]=2;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists (not ([x]=2))\nObservation CoWW Never 0 1\nTime CoWW 0.00\nHash=03dceb1df454c966f652cda642fec8ac\n\n",
+      "stderr": "",
+      "runtime": 0.048602770999877976,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.048602770999877976,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWW Allowed\nStates 1\n[x]=2;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists (not ([x]=2))\nObservation CoWW Never 0 1\nTime CoWW 0.00\nHash=03dceb1df454c966f652cda642fec8ac\n\n",
+      "stderr": "",
+      "runtime": 0.048576185000001715,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.048576185000001715,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/CO/CoWW.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWW Allowed\nStates 1\n[x]=2;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists (not ([x]=2))\nObservation CoWW Never 0 1\nTime CoWW 0.00\nHash=03dceb1df454c966f652cda642fec8ac\n\n",
+      "stderr": "",
+      "runtime": 0.04848367599993253,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWW",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.04848367599993253,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWR Forbidden\nStates 3\n0:x7=1; [x]=1;\n0:x7=1; [x]=2;\n0:x7=2; [x]=2;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists ([x]=1 /\\ 0:x7=2)\nObservation CoWR Never 0 3\nTime CoWR 0.01\nHash=61973d804361f2be5b04b1b5c60f9fa6\n\n",
+      "stderr": "",
+      "runtime": 0.22759344299993245,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.22759344299993245,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWR Forbidden\nStates 3\n0:x7=1; [x]=1;\n0:x7=1; [x]=2;\n0:x7=2; [x]=2;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists ([x]=1 /\\ 0:x7=2)\nObservation CoWR Never 0 3\nTime CoWR 0.01\nHash=61973d804361f2be5b04b1b5c60f9fa6\n\n",
+      "stderr": "",
+      "runtime": 0.05227709499990851,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05227709499990851,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWR Forbidden\nStates 3\n0:x7=1; [x]=1;\n0:x7=1; [x]=2;\n0:x7=2; [x]=2;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists ([x]=1 /\\ 0:x7=2)\nObservation CoWR Never 0 3\nTime CoWR 0.01\nHash=61973d804361f2be5b04b1b5c60f9fa6\n\n",
+      "stderr": "",
+      "runtime": 0.05148245999998835,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05148245999998835,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/CoWR.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test CoWR Forbidden\nStates 3\n0:x7=1; [x]=1;\n0:x7=1; [x]=2;\n0:x7=2; [x]=2;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists ([x]=1 /\\ 0:x7=2)\nObservation CoWR Never 0 3\nTime CoWR 0.01\nHash=61973d804361f2be5b04b1b5c60f9fa6\n\n",
+      "stderr": "",
+      "runtime": 0.052221624999901906,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "CoWR",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "[x]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.052221624999901906,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "RWC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test RWC Allowed\nStates 8\n1:x5=0; 1:x7=0; 2:x7=0;\n1:x5=0; 1:x7=0; 2:x7=1;\n1:x5=0; 1:x7=1; 2:x7=0;\n1:x5=0; 1:x7=1; 2:x7=1;\n1:x5=1; 1:x7=0; 2:x7=0;\n1:x5=1; 1:x7=0; 2:x7=1;\n1:x5=1; 1:x7=1; 2:x7=0;\n1:x5=1; 1:x7=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 1:x7=0 /\\ 2:x7=0)\nObservation RWC Sometimes 1 7\nTime RWC 0.01\nHash=da9c5fceaf7d5f5797ccdc90433d7a33\n\n",
+      "stderr": "",
+      "runtime": 0.23578728699999374,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "RWC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.23578728699999374,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "RWC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test RWC Allowed\nStates 8\n1:x5=0; 1:x7=0; 2:x7=0;\n1:x5=0; 1:x7=0; 2:x7=1;\n1:x5=0; 1:x7=1; 2:x7=0;\n1:x5=0; 1:x7=1; 2:x7=1;\n1:x5=1; 1:x7=0; 2:x7=0;\n1:x5=1; 1:x7=0; 2:x7=1;\n1:x5=1; 1:x7=1; 2:x7=0;\n1:x5=1; 1:x7=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 1:x7=0 /\\ 2:x7=0)\nObservation RWC Sometimes 1 7\nTime RWC 0.01\nHash=da9c5fceaf7d5f5797ccdc90433d7a33\n\n",
+      "stderr": "",
+      "runtime": 0.05413697499989212,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "RWC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05413697499989212,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "RWC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test RWC Allowed\nStates 8\n1:x5=0; 1:x7=0; 2:x7=0;\n1:x5=0; 1:x7=0; 2:x7=1;\n1:x5=0; 1:x7=1; 2:x7=0;\n1:x5=0; 1:x7=1; 2:x7=1;\n1:x5=1; 1:x7=0; 2:x7=0;\n1:x5=1; 1:x7=0; 2:x7=1;\n1:x5=1; 1:x7=1; 2:x7=0;\n1:x5=1; 1:x7=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 1:x7=0 /\\ 2:x7=0)\nObservation RWC Sometimes 1 7\nTime RWC 0.01\nHash=da9c5fceaf7d5f5797ccdc90433d7a33\n\n",
+      "stderr": "",
+      "runtime": 0.05335134300003119,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "RWC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05335134300003119,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "RWC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/RWC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test RWC Allowed\nStates 8\n1:x5=0; 1:x7=0; 2:x7=0;\n1:x5=0; 1:x7=0; 2:x7=1;\n1:x5=0; 1:x7=1; 2:x7=0;\n1:x5=0; 1:x7=1; 2:x7=1;\n1:x5=1; 1:x7=0; 2:x7=0;\n1:x5=1; 1:x7=0; 2:x7=1;\n1:x5=1; 1:x7=1; 2:x7=0;\n1:x5=1; 1:x7=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 1:x7=0 /\\ 2:x7=0)\nObservation RWC Sometimes 1 7\nTime RWC 0.01\nHash=da9c5fceaf7d5f5797ccdc90433d7a33\n\n",
+      "stderr": "",
+      "runtime": 0.055665330000010727,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "RWC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.055665330000010727,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "WRC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test WRC Allowed\nStates 8\n1:x5=0; 2:x5=0; 2:x7=0;\n1:x5=0; 2:x5=0; 2:x7=1;\n1:x5=0; 2:x5=1; 2:x7=0;\n1:x5=0; 2:x5=1; 2:x7=1;\n1:x5=1; 2:x5=0; 2:x7=0;\n1:x5=1; 2:x5=0; 2:x7=1;\n1:x5=1; 2:x5=1; 2:x7=0;\n1:x5=1; 2:x5=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 2:x5=1 /\\ 2:x7=0)\nObservation WRC Sometimes 1 7\nTime WRC 0.01\nHash=2fa28628dad8987651ff47fd1817dae0\n\n",
+      "stderr": "",
+      "runtime": 0.2161363939999319,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "WRC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.2161363939999319,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "WRC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test WRC Allowed\nStates 8\n1:x5=0; 2:x5=0; 2:x7=0;\n1:x5=0; 2:x5=0; 2:x7=1;\n1:x5=0; 2:x5=1; 2:x7=0;\n1:x5=0; 2:x5=1; 2:x7=1;\n1:x5=1; 2:x5=0; 2:x7=0;\n1:x5=1; 2:x5=0; 2:x7=1;\n1:x5=1; 2:x5=1; 2:x7=0;\n1:x5=1; 2:x5=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 2:x5=1 /\\ 2:x7=0)\nObservation WRC Sometimes 1 7\nTime WRC 0.01\nHash=2fa28628dad8987651ff47fd1817dae0\n\n",
+      "stderr": "",
+      "runtime": 0.05439194200016573,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "WRC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05439194200016573,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "WRC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test WRC Allowed\nStates 8\n1:x5=0; 2:x5=0; 2:x7=0;\n1:x5=0; 2:x5=0; 2:x7=1;\n1:x5=0; 2:x5=1; 2:x7=0;\n1:x5=0; 2:x5=1; 2:x7=1;\n1:x5=1; 2:x5=0; 2:x7=0;\n1:x5=1; 2:x5=0; 2:x7=1;\n1:x5=1; 2:x5=1; 2:x7=0;\n1:x5=1; 2:x5=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 2:x5=1 /\\ 2:x7=0)\nObservation WRC Sometimes 1 7\nTime WRC 0.01\nHash=2fa28628dad8987651ff47fd1817dae0\n\n",
+      "stderr": "",
+      "runtime": 0.05424603900019065,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "WRC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05424603900019065,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "WRC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SF_THESIS/BASIC/WRC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test WRC Allowed\nStates 8\n1:x5=0; 2:x5=0; 2:x7=0;\n1:x5=0; 2:x5=0; 2:x7=1;\n1:x5=0; 2:x5=1; 2:x7=0;\n1:x5=0; 2:x5=1; 2:x7=1;\n1:x5=1; 2:x5=0; 2:x7=0;\n1:x5=1; 2:x5=0; 2:x7=1;\n1:x5=1; 2:x5=1; 2:x7=0;\n1:x5=1; 2:x5=1; 2:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 7\nCondition exists (1:x5=1 /\\ 2:x5=1 /\\ 2:x7=0)\nObservation WRC Sometimes 1 7\nTime WRC 0.01\nHash=2fa28628dad8987651ff47fd1817dae0\n\n",
+      "stderr": "",
+      "runtime": 0.05591549699988718,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "WRC",
+      "state_count": 8,
+      "states": [
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "2:x5": 1,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 0,
+          "2:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "2:x5": 1,
+          "2:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 7,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05591549699988718,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.19744331800006876,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.19744331800006876,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.05268943099986245,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05268943099986245,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.05338179099999252,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05338179099999252,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/LB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB Allowed\nStates 4\n0:x5=0; 1:x5=0;\n0:x5=0; 1:x5=1;\n0:x5=1; 1:x5=0;\n0:x5=1; 1:x5=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1)\nObservation LB Sometimes 1 3\nTime LB 0.01\nHash=585d57e5ad552d5cb01e772ee7cc749c\n\n",
+      "stderr": "",
+      "runtime": 0.053266202000031626,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 1,
+          "1:x5": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.053266202000031626,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.2331762130002062,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.2331762130002062,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.05349454099996365,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05349454099996365,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.05195758099989689,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05195758099989689,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/MP.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP Allowed\nStates 4\n1:x5=0; 1:x7=0;\n1:x5=0; 1:x7=1;\n1:x5=1; 1:x7=0;\n1:x5=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x7=0)\nObservation MP Sometimes 1 3\nTime MP 0.01\nHash=2939da84098a543efdbb91e30585ab71\n\n",
+      "stderr": "",
+      "runtime": 0.05176853700004358,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x7": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05176853700004358,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.23960501900000963,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.23960501900000963,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.050384675000032075,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.050384675000032075,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.05273487399995247,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05273487399995247,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "SB",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/RelAcq_2_THREAD/SB.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SB Allowed\nStates 4\n0:x7=0; 1:x7=0;\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (0:x7=0 /\\ 1:x7=0)\nObservation SB Sometimes 1 3\nTime SB 0.01\nHash=1be21f7e9dba92a472a306f5f690a1f6\n\n",
+      "stderr": "",
+      "runtime": 0.05278708000014376,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SB",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05278708000014376,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+data-amoadd-datas Required\nStates 1\n[a]=1; [b]=1; [x]=1; [y]=1;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition forall ([x]=1 /\\ [y]=1 /\\ [a]=1 /\\ [b]=1)\nObservation LB+data-amoadd-datas Always 3 0\nTime LB+data-amoadd-datas 0.01\nHash=d126c7f6529a9f9fd6d332770932da4f\n\n",
+      "stderr": "",
+      "runtime": 0.2468471120000686,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "state_count": 1,
+      "states": [
+        {
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 1,
+          "[y]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 3,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.2468471120000686,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+data-amoadd-datas Required\nStates 1\n[a]=1; [b]=1; [x]=1; [y]=1;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition forall ([x]=1 /\\ [y]=1 /\\ [a]=1 /\\ [b]=1)\nObservation LB+data-amoadd-datas Always 3 0\nTime LB+data-amoadd-datas 0.01\nHash=d126c7f6529a9f9fd6d332770932da4f\n\n",
+      "stderr": "",
+      "runtime": 0.055558759000177815,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "state_count": 1,
+      "states": [
+        {
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 1,
+          "[y]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 3,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.055558759000177815,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+data-amoadd-datas Required\nStates 1\n[a]=1; [b]=1; [x]=1; [y]=1;\nOk\nWitnesses\nPositive: 4 Negative: 0\nCondition forall ([x]=1 /\\ [y]=1 /\\ [a]=1 /\\ [b]=1)\nObservation LB+data-amoadd-datas Always 4 0\nTime LB+data-amoadd-datas 0.01\nHash=d126c7f6529a9f9fd6d332770932da4f\n\n",
+      "stderr": "",
+      "runtime": 0.056266113999981826,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "state_count": 1,
+      "states": [
+        {
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 1,
+          "[y]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 4,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.056266113999981826,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+data-amoadd-datas.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+data-amoadd-datas Required\nStates 1\n[a]=1; [b]=1; [x]=1; [y]=1;\nOk\nWitnesses\nPositive: 4 Negative: 0\nCondition forall ([x]=1 /\\ [y]=1 /\\ [a]=1 /\\ [b]=1)\nObservation LB+data-amoadd-datas Always 4 0\nTime LB+data-amoadd-datas 0.02\nHash=d126c7f6529a9f9fd6d332770932da4f\n\n",
+      "stderr": "",
+      "runtime": 0.06153360899998006,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+data-amoadd-datas",
+      "state_count": 1,
+      "states": [
+        {
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 1,
+          "[y]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 4,
+      "negative": 0,
+      "model_runtime": 0.02,
+      "process_runtime": 0.06153360899998006,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadd-data-amoadds Allowed\nStates 3\n0:x1=0; 0:x5=0; 1:x1=1; 1:x5=1; [x]=2; [y]=2;\n0:x1=0; 0:x5=1; 1:x1=0; 1:x5=1; [x]=2; [y]=2;\n0:x1=1; 0:x5=1; 1:x1=0; 1:x5=0; [x]=2; [y]=2;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists ([x]=2 /\\ [y]=2 /\\ 0:x1=1 /\\ 0:x5=0 /\\ 1:x1=1 /\\ 1:x5=0)\nObservation LB+amoadd-data-amoadds Never 0 3\nTime LB+amoadd-data-amoadds 0.02\nHash=a2a463057364804854a308054aa0c242\n\n",
+      "stderr": "",
+      "runtime": 0.20301384100002906,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x5": 0,
+          "1:x1": 1,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 0,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 1,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 0,
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.02,
+      "process_runtime": 0.20301384100002906,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadd-data-amoadds Allowed\nStates 3\n0:x1=0; 0:x5=0; 1:x1=1; 1:x5=1; [x]=2; [y]=2;\n0:x1=0; 0:x5=1; 1:x1=0; 1:x5=1; [x]=2; [y]=2;\n0:x1=1; 0:x5=1; 1:x1=0; 1:x5=0; [x]=2; [y]=2;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists ([x]=2 /\\ [y]=2 /\\ 0:x1=1 /\\ 0:x5=0 /\\ 1:x1=1 /\\ 1:x5=0)\nObservation LB+amoadd-data-amoadds Never 0 3\nTime LB+amoadd-data-amoadds 0.02\nHash=a2a463057364804854a308054aa0c242\n\n",
+      "stderr": "",
+      "runtime": 0.0674815889999536,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x5": 0,
+          "1:x1": 1,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 0,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 1,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 0,
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.02,
+      "process_runtime": 0.0674815889999536,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadd-data-amoadds Allowed\nStates 3\n0:x1=0; 0:x5=0; 1:x1=1; 1:x5=1; [x]=2; [y]=2;\n0:x1=0; 0:x5=1; 1:x1=0; 1:x5=1; [x]=2; [y]=2;\n0:x1=1; 0:x5=1; 1:x1=0; 1:x5=0; [x]=2; [y]=2;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists ([x]=2 /\\ [y]=2 /\\ 0:x1=1 /\\ 0:x5=0 /\\ 1:x1=1 /\\ 1:x5=0)\nObservation LB+amoadd-data-amoadds Never 0 3\nTime LB+amoadd-data-amoadds 0.03\nHash=a2a463057364804854a308054aa0c242\n\n",
+      "stderr": "",
+      "runtime": 0.07661775199994736,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x5": 0,
+          "1:x1": 1,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 0,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 1,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 0,
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.03,
+      "process_runtime": 0.07661775199994736,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadd-data-amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadd-data-amoadds Allowed\nStates 3\n0:x1=0; 0:x5=0; 1:x1=1; 1:x5=1; [x]=2; [y]=2;\n0:x1=0; 0:x5=1; 1:x1=0; 1:x5=1; [x]=2; [y]=2;\n0:x1=1; 0:x5=1; 1:x1=0; 1:x5=0; [x]=2; [y]=2;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists ([x]=2 /\\ [y]=2 /\\ 0:x1=1 /\\ 0:x5=0 /\\ 1:x1=1 /\\ 1:x5=0)\nObservation LB+amoadd-data-amoadds Never 0 3\nTime LB+amoadd-data-amoadds 0.05\nHash=a2a463057364804854a308054aa0c242\n\n",
+      "stderr": "",
+      "runtime": 0.09387499999979809,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadd-data-amoadds",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x5": 0,
+          "1:x1": 1,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 0,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 1,
+          "[x]": 2,
+          "[y]": 2
+        },
+        {
+          "0:x1": 1,
+          "0:x5": 1,
+          "1:x1": 0,
+          "1:x5": 0,
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.05,
+      "process_runtime": 0.09387499999979809,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP+fence.rw.rw+data-amoswap-addr Allowed\nStates 3\n1:x5=0; 1:x10=0;\n1:x5=0; 1:x10=1;\n1:x5=1; 1:x10=1;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x10=0)\nObservation MP+fence.rw.rw+data-amoswap-addr Never 0 3\nTime MP+fence.rw.rw+data-amoswap-addr 0.01\nHash=3e68c57c57dac8921aab7ce66e24d630\n\n",
+      "stderr": "",
+      "runtime": 0.2481631569999081,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "state_count": 3,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x10": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x10": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x10": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.2481631569999081,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP+fence.rw.rw+data-amoswap-addr Allowed\nStates 3\n1:x5=0; 1:x10=0;\n1:x5=0; 1:x10=1;\n1:x5=1; 1:x10=1;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x10=0)\nObservation MP+fence.rw.rw+data-amoswap-addr Never 0 3\nTime MP+fence.rw.rw+data-amoswap-addr 0.01\nHash=3e68c57c57dac8921aab7ce66e24d630\n\n",
+      "stderr": "",
+      "runtime": 0.05374192099998254,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "state_count": 3,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x10": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x10": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x10": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05374192099998254,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP+fence.rw.rw+data-amoswap-addr Allowed\nStates 4\n1:x5=0; 1:x10=0;\n1:x5=0; 1:x10=1;\n1:x5=1; 1:x10=0;\n1:x5=1; 1:x10=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x10=0)\nObservation MP+fence.rw.rw+data-amoswap-addr Sometimes 1 3\nTime MP+fence.rw.rw+data-amoswap-addr 0.01\nHash=3e68c57c57dac8921aab7ce66e24d630\n\n",
+      "stderr": "",
+      "runtime": 0.053591910000022835,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x10": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x10": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x10": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x10": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.053591910000022835,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/MP+fence.rw.rw+data-amoswap-addr.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test MP+fence.rw.rw+data-amoswap-addr Allowed\nStates 4\n1:x5=0; 1:x10=0;\n1:x5=0; 1:x10=1;\n1:x5=1; 1:x10=0;\n1:x5=1; 1:x10=1;\nOk\nWitnesses\nPositive: 1 Negative: 3\nCondition exists (1:x5=1 /\\ 1:x10=0)\nObservation MP+fence.rw.rw+data-amoswap-addr Sometimes 1 3\nTime MP+fence.rw.rw+data-amoswap-addr 0.01\nHash=3e68c57c57dac8921aab7ce66e24d630\n\n",
+      "stderr": "",
+      "runtime": 0.06070625400002427,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "MP+fence.rw.rw+data-amoswap-addr",
+      "state_count": 4,
+      "states": [
+        {
+          "1:x5": 0,
+          "1:x10": 0
+        },
+        {
+          "1:x5": 0,
+          "1:x10": 1
+        },
+        {
+          "1:x5": 1,
+          "1:x10": 0
+        },
+        {
+          "1:x5": 1,
+          "1:x10": 1
+        }
+      ],
+      "observation": "Sometimes",
+      "positive": 1,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.06070625400002427,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test ForwardAMO Allowed\nStates 3\n0:x5=0; 1:x4=1; 1:x5=0;\n0:x5=0; 1:x4=1; 1:x5=1;\n0:x5=1; 1:x4=1; 1:x5=0;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1 /\\ 1:x4=1)\nObservation ForwardAMO Never 0 3\nTime ForwardAMO 0.01\nHash=2261ce19be75e939167106d8a038d17f\n\n",
+      "stderr": "",
+      "runtime": 0.30560333400012496,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x4": 1,
+          "1:x5": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.30560333400012496,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test ForwardAMO Allowed\nStates 3\n0:x5=0; 1:x4=1; 1:x5=0;\n0:x5=0; 1:x4=1; 1:x5=1;\n0:x5=1; 1:x4=1; 1:x5=0;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1 /\\ 1:x4=1)\nObservation ForwardAMO Never 0 3\nTime ForwardAMO 0.01\nHash=2261ce19be75e939167106d8a038d17f\n\n",
+      "stderr": "",
+      "runtime": 0.053908804999991844,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x4": 1,
+          "1:x5": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.053908804999991844,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test ForwardAMO Allowed\nStates 3\n0:x5=0; 1:x4=1; 1:x5=0;\n0:x5=0; 1:x4=1; 1:x5=1;\n0:x5=1; 1:x4=1; 1:x5=0;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1 /\\ 1:x4=1)\nObservation ForwardAMO Never 0 3\nTime ForwardAMO 0.01\nHash=2261ce19be75e939167106d8a038d17f\n\n",
+      "stderr": "",
+      "runtime": 0.055979120000074545,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x4": 1,
+          "1:x5": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.055979120000074545,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/ForwardAMO.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test ForwardAMO Allowed\nStates 3\n0:x5=0; 1:x4=1; 1:x5=0;\n0:x5=0; 1:x4=1; 1:x5=1;\n0:x5=1; 1:x4=1; 1:x5=0;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists (0:x5=1 /\\ 1:x5=1 /\\ 1:x4=1)\nObservation ForwardAMO Never 0 3\nTime ForwardAMO 0.02\nHash=2261ce19be75e939167106d8a038d17f\n\n",
+      "stderr": "",
+      "runtime": 0.06433363799988001,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "ForwardAMO",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 0
+        },
+        {
+          "0:x5": 0,
+          "1:x4": 1,
+          "1:x5": 1
+        },
+        {
+          "0:x5": 1,
+          "1:x4": 1,
+          "1:x5": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.02,
+      "process_runtime": 0.06433363799988001,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadds Required\nStates 1\n[x]=2; [y]=2;\nOk\nWitnesses\nPositive: 4 Negative: 0\nCondition forall ([x]=2 /\\ [y]=2)\nObservation LB+amoadds Always 4 0\nTime LB+amoadds 0.02\nHash=f6bee558824aeca1abeb000a667e57d9\n\n",
+      "stderr": "",
+      "runtime": 0.22345817799987344,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 4,
+      "negative": 0,
+      "model_runtime": 0.02,
+      "process_runtime": 0.22345817799987344,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadds Required\nStates 1\n[x]=2; [y]=2;\nOk\nWitnesses\nPositive: 4 Negative: 0\nCondition forall ([x]=2 /\\ [y]=2)\nObservation LB+amoadds Always 4 0\nTime LB+amoadds 0.02\nHash=f6bee558824aeca1abeb000a667e57d9\n\n",
+      "stderr": "",
+      "runtime": 0.06363834800004042,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 4,
+      "negative": 0,
+      "model_runtime": 0.02,
+      "process_runtime": 0.06363834800004042,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadds Required\nStates 1\n[x]=2; [y]=2;\nOk\nWitnesses\nPositive: 4 Negative: 0\nCondition forall ([x]=2 /\\ [y]=2)\nObservation LB+amoadds Always 4 0\nTime LB+amoadds 0.03\nHash=f6bee558824aeca1abeb000a667e57d9\n\n",
+      "stderr": "",
+      "runtime": 0.07260281799995028,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 4,
+      "negative": 0,
+      "model_runtime": 0.03,
+      "process_runtime": 0.07260281799995028,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LB+amoadds.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LB+amoadds Required\nStates 1\n[x]=2; [y]=2;\nOk\nWitnesses\nPositive: 4 Negative: 0\nCondition forall ([x]=2 /\\ [y]=2)\nObservation LB+amoadds Always 4 0\nTime LB+amoadds 0.04\nHash=f6bee558824aeca1abeb000a667e57d9\n\n",
+      "stderr": "",
+      "runtime": 0.08825569700002234,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LB+amoadds",
+      "state_count": 1,
+      "states": [
+        {
+          "[x]": 2,
+          "[y]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 4,
+      "negative": 0,
+      "model_runtime": 0.04,
+      "process_runtime": 0.08825569700002234,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test AMO-FENCE Forbidden\nStates 3\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists (0:x7=0 /\\ 1:x7=0)\nObservation AMO-FENCE Never 0 3\nTime AMO-FENCE 0.01\nHash=1067b69e237d22fb7cf8514e358a5a42\n\n",
+      "stderr": "",
+      "runtime": 0.2317880260000038,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.2317880260000038,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test AMO-FENCE Forbidden\nStates 3\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists (0:x7=0 /\\ 1:x7=0)\nObservation AMO-FENCE Never 0 3\nTime AMO-FENCE 0.01\nHash=1067b69e237d22fb7cf8514e358a5a42\n\n",
+      "stderr": "",
+      "runtime": 0.05277086299997791,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05277086299997791,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test AMO-FENCE Forbidden\nStates 3\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists (0:x7=0 /\\ 1:x7=0)\nObservation AMO-FENCE Never 0 3\nTime AMO-FENCE 0.01\nHash=1067b69e237d22fb7cf8514e358a5a42\n\n",
+      "stderr": "",
+      "runtime": 0.0533623549999902,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.0533623549999902,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/AMO-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test AMO-FENCE Forbidden\nStates 3\n0:x7=0; 1:x7=1;\n0:x7=1; 1:x7=0;\n0:x7=1; 1:x7=1;\nOk\nWitnesses\nPositive: 3 Negative: 0\nCondition ~exists (0:x7=0 /\\ 1:x7=0)\nObservation AMO-FENCE Never 0 3\nTime AMO-FENCE 0.02\nHash=1067b69e237d22fb7cf8514e358a5a42\n\n",
+      "stderr": "",
+      "runtime": 0.06944035200012877,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "AMO-FENCE",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.02,
+      "process_runtime": 0.06944035200012877,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test amoswap.w.aq.rl Required\nStates 1\n0:x1=0; [x]=1;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition forall (0:x1=0 /\\ [x]=1)\nObservation amoswap.w.aq.rl Always 1 0\nTime amoswap.w.aq.rl 0.00\nHash=ba6f160115e2c7844292236b3ea070cc\n\n",
+      "stderr": "",
+      "runtime": 0.19557433399995716,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x1": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 1,
+      "negative": 0,
+      "model_runtime": 0.0,
+      "process_runtime": 0.19557433399995716,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test amoswap.w.aq.rl Required\nStates 1\n0:x1=0; [x]=1;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition forall (0:x1=0 /\\ [x]=1)\nObservation amoswap.w.aq.rl Always 1 0\nTime amoswap.w.aq.rl 0.00\nHash=ba6f160115e2c7844292236b3ea070cc\n\n",
+      "stderr": "",
+      "runtime": 0.048333706999983406,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x1": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 1,
+      "negative": 0,
+      "model_runtime": 0.0,
+      "process_runtime": 0.048333706999983406,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test amoswap.w.aq.rl Required\nStates 1\n0:x1=0; [x]=1;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition forall (0:x1=0 /\\ [x]=1)\nObservation amoswap.w.aq.rl Always 1 0\nTime amoswap.w.aq.rl 0.00\nHash=ba6f160115e2c7844292236b3ea070cc\n\n",
+      "stderr": "",
+      "runtime": 0.048770888000035484,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x1": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 1,
+      "negative": 0,
+      "model_runtime": 0.0,
+      "process_runtime": 0.048770888000035484,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/SINGLE_INST/amoswap.w.aq.rl.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test amoswap.w.aq.rl Required\nStates 1\n0:x1=0; [x]=1;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition forall (0:x1=0 /\\ [x]=1)\nObservation amoswap.w.aq.rl Always 1 0\nTime amoswap.w.aq.rl 0.00\nHash=ba6f160115e2c7844292236b3ea070cc\n\n",
+      "stderr": "",
+      "runtime": 0.04903798000009374,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "amoswap.w.aq.rl",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x1": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 1,
+      "negative": 0,
+      "model_runtime": 0.0,
+      "process_runtime": 0.04903798000009374,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-NOT-FENCE Allowed\nStates 12\n0:x7=0; 1:x7=1; [c]=0; [d]=0;\n0:x7=0; 1:x7=1; [c]=0; [d]=1;\n0:x7=0; 1:x7=1; [c]=1; [d]=0;\n0:x7=0; 1:x7=1; [c]=1; [d]=1;\n0:x7=1; 1:x7=0; [c]=0; [d]=0;\n0:x7=1; 1:x7=0; [c]=0; [d]=1;\n0:x7=1; 1:x7=0; [c]=1; [d]=0;\n0:x7=1; 1:x7=0; [c]=1; [d]=1;\n0:x7=1; 1:x7=1; [c]=0; [d]=0;\n0:x7=1; 1:x7=1; [c]=0; [d]=1;\n0:x7=1; 1:x7=1; [c]=1; [d]=0;\n0:x7=1; 1:x7=1; [c]=1; [d]=1;\nNo\nWitnesses\nPositive: 0 Negative: 12\nCondition exists ([c]=1 /\\ [d]=1 /\\ 0:x7=0 /\\ 1:x7=0)\nObservation LR-SC-NOT-FENCE Never 0 12\nTime LR-SC-NOT-FENCE 0.03\nHash=544838a0d1533238e14999b6643fd779\n\n",
+      "stderr": "",
+      "runtime": 0.257098256000063,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "state_count": 12,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 1,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 12,
+      "model_runtime": 0.03,
+      "process_runtime": 0.257098256000063,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-NOT-FENCE Allowed\nStates 12\n0:x7=0; 1:x7=1; [c]=0; [d]=0;\n0:x7=0; 1:x7=1; [c]=0; [d]=1;\n0:x7=0; 1:x7=1; [c]=1; [d]=0;\n0:x7=0; 1:x7=1; [c]=1; [d]=1;\n0:x7=1; 1:x7=0; [c]=0; [d]=0;\n0:x7=1; 1:x7=0; [c]=0; [d]=1;\n0:x7=1; 1:x7=0; [c]=1; [d]=0;\n0:x7=1; 1:x7=0; [c]=1; [d]=1;\n0:x7=1; 1:x7=1; [c]=0; [d]=0;\n0:x7=1; 1:x7=1; [c]=0; [d]=1;\n0:x7=1; 1:x7=1; [c]=1; [d]=0;\n0:x7=1; 1:x7=1; [c]=1; [d]=1;\nNo\nWitnesses\nPositive: 0 Negative: 12\nCondition exists ([c]=1 /\\ [d]=1 /\\ 0:x7=0 /\\ 1:x7=0)\nObservation LR-SC-NOT-FENCE Never 0 12\nTime LR-SC-NOT-FENCE 0.03\nHash=544838a0d1533238e14999b6643fd779\n\n",
+      "stderr": "",
+      "runtime": 0.0764455270000326,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "state_count": 12,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 1,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 12,
+      "model_runtime": 0.03,
+      "process_runtime": 0.0764455270000326,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-NOT-FENCE Allowed\nStates 12\n0:x7=0; 1:x7=1; [c]=0; [d]=0;\n0:x7=0; 1:x7=1; [c]=0; [d]=1;\n0:x7=0; 1:x7=1; [c]=1; [d]=0;\n0:x7=0; 1:x7=1; [c]=1; [d]=1;\n0:x7=1; 1:x7=0; [c]=0; [d]=0;\n0:x7=1; 1:x7=0; [c]=0; [d]=1;\n0:x7=1; 1:x7=0; [c]=1; [d]=0;\n0:x7=1; 1:x7=0; [c]=1; [d]=1;\n0:x7=1; 1:x7=1; [c]=0; [d]=0;\n0:x7=1; 1:x7=1; [c]=0; [d]=1;\n0:x7=1; 1:x7=1; [c]=1; [d]=0;\n0:x7=1; 1:x7=1; [c]=1; [d]=1;\nNo\nWitnesses\nPositive: 0 Negative: 12\nCondition exists ([c]=1 /\\ [d]=1 /\\ 0:x7=0 /\\ 1:x7=0)\nObservation LR-SC-NOT-FENCE Never 0 12\nTime LR-SC-NOT-FENCE 0.03\nHash=544838a0d1533238e14999b6643fd779\n\n",
+      "stderr": "",
+      "runtime": 0.07392646999983299,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "state_count": 12,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 1,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 1
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 1,
+          "[d]": 1
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 12,
+      "model_runtime": 0.03,
+      "process_runtime": 0.07392646999983299,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-NOT-FENCE.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-NOT-FENCE Allowed\nStates 3\n0:x7=0; 1:x7=1; [c]=0; [d]=0;\n0:x7=1; 1:x7=0; [c]=0; [d]=0;\n0:x7=1; 1:x7=1; [c]=0; [d]=0;\nNo\nWitnesses\nPositive: 0 Negative: 3\nCondition exists ([c]=1 /\\ [d]=1 /\\ 0:x7=0 /\\ 1:x7=0)\nObservation LR-SC-NOT-FENCE Never 0 3\nTime LR-SC-NOT-FENCE 0.01\nHash=544838a0d1533238e14999b6643fd779\n\n",
+      "stderr": "",
+      "runtime": 0.06135961099994347,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-NOT-FENCE",
+      "state_count": 3,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 0,
+          "[c]": 0,
+          "[d]": 0
+        },
+        {
+          "0:x7": 1,
+          "1:x7": 1,
+          "[c]": 0,
+          "[d]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 3,
+      "model_runtime": 0.01,
+      "process_runtime": 0.06135961099994347,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc1 Allowed\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc1 Never 0 1\nTime LR-SC-diff-loc1 0.00\nHash=85a84102c453b7aa8c2c813e2f03c06e\n\n",
+      "stderr": "",
+      "runtime": 0.2256809529999373,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.2256809529999373,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc1 Allowed\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc1 Never 0 1\nTime LR-SC-diff-loc1 0.00\nHash=85a84102c453b7aa8c2c813e2f03c06e\n\n",
+      "stderr": "",
+      "runtime": 0.05026336000014453,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.05026336000014453,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc1 Allowed\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc1 Never 0 1\nTime LR-SC-diff-loc1 0.00\nHash=85a84102c453b7aa8c2c813e2f03c06e\n\n",
+      "stderr": "",
+      "runtime": 0.04989318199977788,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.04989318199977788,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc1.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc1 Allowed\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 1\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc1 Never 0 1\nTime LR-SC-diff-loc1 0.00\nHash=85a84102c453b7aa8c2c813e2f03c06e\n\n",
+      "stderr": "",
+      "runtime": 0.05029718700006924,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc1",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.05029718700006924,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc2 Allowed\nStates 4\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 4\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ [a]=1 /\\ [b]=1 /\\ 0:x1=0 /\\ 0:x4=1 /\\ 0:x8=0 /\\ 1:x1=0 /\\ 1:x4=1 /\\ 1:x8=0)\nObservation LR-SC-diff-loc2 Never 0 4\nTime LR-SC-diff-loc2 0.01\nHash=d56c5c61a11d1cf31c0f661139801b35\n\n",
+      "stderr": "",
+      "runtime": 0.23082642500003203,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 4,
+      "model_runtime": 0.01,
+      "process_runtime": 0.23082642500003203,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc2 Allowed\nStates 4\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 4\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ [a]=1 /\\ [b]=1 /\\ 0:x1=0 /\\ 0:x4=1 /\\ 0:x8=0 /\\ 1:x1=0 /\\ 1:x4=1 /\\ 1:x8=0)\nObservation LR-SC-diff-loc2 Never 0 4\nTime LR-SC-diff-loc2 0.01\nHash=d56c5c61a11d1cf31c0f661139801b35\n\n",
+      "stderr": "",
+      "runtime": 0.05806831599988982,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 4,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05806831599988982,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc2 Allowed\nStates 4\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 4\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ [a]=1 /\\ [b]=1 /\\ 0:x1=0 /\\ 0:x4=1 /\\ 0:x8=0 /\\ 1:x1=0 /\\ 1:x4=1 /\\ 1:x8=0)\nObservation LR-SC-diff-loc2 Never 0 4\nTime LR-SC-diff-loc2 0.01\nHash=d56c5c61a11d1cf31c0f661139801b35\n\n",
+      "stderr": "",
+      "runtime": 0.05762554900002215,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 4,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05762554900002215,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc2.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc2 Allowed\nStates 4\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\n0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;\nNo\nWitnesses\nPositive: 0 Negative: 4\nCondition exists ([x]=0 /\\ [y]=1 /\\ [z]=1 /\\ [a]=1 /\\ [b]=1 /\\ 0:x1=0 /\\ 0:x4=1 /\\ 0:x8=0 /\\ 1:x1=0 /\\ 1:x4=1 /\\ 1:x8=0)\nObservation LR-SC-diff-loc2 Never 0 4\nTime LR-SC-diff-loc2 0.01\nHash=d56c5c61a11d1cf31c0f661139801b35\n\n",
+      "stderr": "",
+      "runtime": 0.05979281899999478,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc2",
+      "state_count": 4,
+      "states": [
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 0,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 0,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        },
+        {
+          "0:x1": 0,
+          "0:x4": 1,
+          "0:x8": 1,
+          "1:x1": 0,
+          "1:x4": 1,
+          "1:x8": 1,
+          "[a]": 1,
+          "[b]": 1,
+          "[x]": 0,
+          "[y]": 0,
+          "[z]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 4,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05979281899999478,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc3 Forbidden\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition ~exists ([x]=1 /\\ [y]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc3 Never 0 1\nTime LR-SC-diff-loc3 0.00\nHash=6442e71e4ab00f14bf84008228ca61fa\n\n",
+      "stderr": "",
+      "runtime": 0.223754339999914,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.223754339999914,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc3 Forbidden\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition ~exists ([x]=1 /\\ [y]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc3 Never 0 1\nTime LR-SC-diff-loc3 0.00\nHash=6442e71e4ab00f14bf84008228ca61fa\n\n",
+      "stderr": "",
+      "runtime": 0.05148963999999978,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.05148963999999978,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc3 Forbidden\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition ~exists ([x]=1 /\\ [y]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc3 Never 0 1\nTime LR-SC-diff-loc3 0.00\nHash=6442e71e4ab00f14bf84008228ca61fa\n\n",
+      "stderr": "",
+      "runtime": 0.05097380200004409,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.05097380200004409,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/LR-SC-diff-loc3.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test LR-SC-diff-loc3 Forbidden\nStates 1\n0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0; [y]=0;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition ~exists ([x]=1 /\\ [y]=1 /\\ 0:x5=0 /\\ 0:x8=0 /\\ 1:x5=0 /\\ 1:x8=0)\nObservation LR-SC-diff-loc3 Never 0 1\nTime LR-SC-diff-loc3 0.00\nHash=6442e71e4ab00f14bf84008228ca61fa\n\n",
+      "stderr": "",
+      "runtime": 0.052811821999966924,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "LR-SC-diff-loc3",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x5": 0,
+          "0:x8": 1,
+          "1:x5": 0,
+          "1:x8": 1,
+          "[x]": 0,
+          "[y]": 0
+        }
+      ],
+      "observation": "Never",
+      "positive": 0,
+      "negative": 1,
+      "model_runtime": 0.0,
+      "process_runtime": 0.052811821999966924,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC Required\nStates 2\n0:x7=0; 1:x7=1; [x]=2;\n0:x7=2; 1:x7=0; [x]=1;\nOk\nWitnesses\nPositive: 2 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1)\nObservation SWAP-LR-SC Always 2 0\nTime SWAP-LR-SC 0.01\nHash=b854653b4d145793cc8945d971529393\n\n",
+      "stderr": "",
+      "runtime": 0.21685090000005403,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "state_count": 2,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "1:x7": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 2,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.21685090000005403,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC Required\nStates 2\n0:x7=0; 1:x7=1; [x]=2;\n0:x7=2; 1:x7=0; [x]=1;\nOk\nWitnesses\nPositive: 2 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1)\nObservation SWAP-LR-SC Always 2 0\nTime SWAP-LR-SC 0.01\nHash=b854653b4d145793cc8945d971529393\n\n",
+      "stderr": "",
+      "runtime": 0.05717478399992615,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "state_count": 2,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "1:x7": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 2,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.05717478399992615,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC Required\nStates 2\n0:x7=0; 1:x7=1; [x]=2;\n0:x7=2; 1:x7=0; [x]=1;\nOk\nWitnesses\nPositive: 2 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1)\nObservation SWAP-LR-SC Always 2 0\nTime SWAP-LR-SC 0.01\nHash=b854653b4d145793cc8945d971529393\n\n",
+      "stderr": "",
+      "runtime": 0.059773575999997774,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "state_count": 2,
+      "states": [
+        {
+          "0:x7": 0,
+          "1:x7": 1,
+          "[x]": 2
+        },
+        {
+          "0:x7": 2,
+          "1:x7": 0,
+          "[x]": 1
+        }
+      ],
+      "observation": "Always",
+      "positive": 2,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.059773575999997774,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC Required\nStates 0\nOk\nWitnesses\nPositive: 0 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1)\nObservation SWAP-LR-SC Never 0 0\nTime SWAP-LR-SC 0.00\nHash=b854653b4d145793cc8945d971529393\n\n",
+      "stderr": "",
+      "runtime": 0.0501130350000949,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC",
+      "state_count": 0,
+      "states": [],
+      "observation": null,
+      "positive": 0,
+      "negative": 0,
+      "model_runtime": null,
+      "process_runtime": 0.0501130350000949,
+      "valid": false,
+      "error": "No execution states produced"
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus",
+    "configuration": "A",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC+FULL Required\nStates 7\n0:x7=0; 0:x8=0; 1:x7=0; 1:x8=1; [x]=1;\n0:x7=0; 0:x8=0; 1:x7=1; 1:x8=0; [x]=2;\n0:x7=0; 0:x8=0; 1:x7=1; 1:x8=1; [x]=1;\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=1; [x]=0;\n0:x7=2; 0:x8=0; 1:x7=0; 1:x8=0; [x]=1;\n0:x7=2; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;\nOk\nWitnesses\nPositive: 7 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1 \\/ not (0:x8=0) \\/ not (1:x8=0))\nObservation SWAP-LR-SC+FULL Always 7 0\nTime SWAP-LR-SC+FULL 0.02\nHash=a8cf3f2bc46a0f7ca32246ac29f09572\n\n",
+      "stderr": "",
+      "runtime": 0.24095525600000656,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "state_count": 7,
+      "states": [
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 1,
+          "1:x8": 0,
+          "[x]": 2
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 1,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 2
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 0
+        },
+        {
+          "0:x7": 2,
+          "0:x8": 0,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 1
+        },
+        {
+          "0:x7": 2,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 7,
+      "negative": 0,
+      "model_runtime": 0.02,
+      "process_runtime": 0.24095525600000656,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus",
+    "configuration": "B",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC+FULL Required\nStates 7\n0:x7=0; 0:x8=0; 1:x7=0; 1:x8=1; [x]=1;\n0:x7=0; 0:x8=0; 1:x7=1; 1:x8=0; [x]=2;\n0:x7=0; 0:x8=0; 1:x7=1; 1:x8=1; [x]=1;\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=1; [x]=0;\n0:x7=2; 0:x8=0; 1:x7=0; 1:x8=0; [x]=1;\n0:x7=2; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;\nOk\nWitnesses\nPositive: 7 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1 \\/ not (0:x8=0) \\/ not (1:x8=0))\nObservation SWAP-LR-SC+FULL Always 7 0\nTime SWAP-LR-SC+FULL 0.01\nHash=a8cf3f2bc46a0f7ca32246ac29f09572\n\n",
+      "stderr": "",
+      "runtime": 0.06140155399998548,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "state_count": 7,
+      "states": [
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 1,
+          "1:x8": 0,
+          "[x]": 2
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 1,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 2
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 0
+        },
+        {
+          "0:x7": 2,
+          "0:x8": 0,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 1
+        },
+        {
+          "0:x7": 2,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 7,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.06140155399998548,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus",
+    "configuration": "C",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "SplittedRMW",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC+FULL Required\nStates 7\n0:x7=0; 0:x8=0; 1:x7=0; 1:x8=1; [x]=1;\n0:x7=0; 0:x8=0; 1:x7=1; 1:x8=0; [x]=2;\n0:x7=0; 0:x8=0; 1:x7=1; 1:x8=1; [x]=1;\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=1; [x]=0;\n0:x7=2; 0:x8=0; 1:x7=0; 1:x8=0; [x]=1;\n0:x7=2; 0:x8=1; 1:x7=0; 1:x8=0; [x]=2;\nOk\nWitnesses\nPositive: 7 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1 \\/ not (0:x8=0) \\/ not (1:x8=0))\nObservation SWAP-LR-SC+FULL Always 7 0\nTime SWAP-LR-SC+FULL 0.01\nHash=a8cf3f2bc46a0f7ca32246ac29f09572\n\n",
+      "stderr": "",
+      "runtime": 0.06534974800001692,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "state_count": 7,
+      "states": [
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 1,
+          "1:x8": 0,
+          "[x]": 2
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 0,
+          "1:x7": 1,
+          "1:x8": 1,
+          "[x]": 1
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 2
+        },
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 0
+        },
+        {
+          "0:x7": 2,
+          "0:x8": 0,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 1
+        },
+        {
+          "0:x7": 2,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 0,
+          "[x]": 2
+        }
+      ],
+      "observation": "Always",
+      "positive": 7,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.06534974800001692,
+      "valid": true,
+      "error": null
+    }
+  },
+  {
+    "test": "external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus",
+    "configuration": "D",
+    "execution": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "command": [
+        "opam",
+        "exec",
+        "--switch=default",
+        "--",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+        "-set-libdir",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+        "-model",
+        "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+        "-variant",
+        "mixed,SplittedRMW,unaligned",
+        "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/non-mixed-size/HAND/SWAP-LR-SC+FULL.litmus"
+      ],
+      "returncode": 0,
+      "stdout": "Test SWAP-LR-SC+FULL Required\nStates 1\n0:x7=0; 0:x8=1; 1:x7=0; 1:x8=1; [x]=0;\nOk\nWitnesses\nPositive: 1 Negative: 0\nCondition forall ([x]=1 /\\ 1:x7=0 /\\ 0:x7=2 \\/ 0:x7=0 /\\ [x]=2 /\\ 1:x7=1 \\/ not (0:x8=0) \\/ not (1:x8=0))\nObservation SWAP-LR-SC+FULL Always 1 0\nTime SWAP-LR-SC+FULL 0.01\nHash=a8cf3f2bc46a0f7ca32246ac29f09572\n\n",
+      "stderr": "",
+      "runtime": 0.052432605000149124,
+      "timed_out": false,
+      "error": null
+    },
+    "parsed": {
+      "tool": "herd7",
+      "test": "SWAP-LR-SC+FULL",
+      "state_count": 1,
+      "states": [
+        {
+          "0:x7": 0,
+          "0:x8": 1,
+          "1:x7": 0,
+          "1:x8": 1,
+          "[x]": 0
+        }
+      ],
+      "observation": "Always",
+      "positive": 1,
+      "negative": 0,
+      "model_runtime": 0.01,
+      "process_runtime": 0.052432605000149124,
+      "valid": true,
+      "error": null
+    }
+  }
+]

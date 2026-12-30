@@ -1,0 +1,13 @@
+Test LB+amoadd-data-amoadds Allowed
+States 3
+0:x1=0; 0:x5=0; 1:x1=1; 1:x5=1; [x]=2; [y]=2;
+0:x1=0; 0:x5=1; 1:x1=0; 1:x5=1; [x]=2; [y]=2;
+0:x1=1; 0:x5=1; 1:x1=0; 1:x5=0; [x]=2; [y]=2;
+No
+Witnesses
+Positive: 0 Negative: 3
+Condition exists ([x]=2 /\ [y]=2 /\ 0:x1=1 /\ 0:x5=0 /\ 1:x1=1 /\ 1:x5=0)
+Observation LB+amoadd-data-amoadds Never 0 3
+Time LB+amoadd-data-amoadds 0.02
+Hash=a2a463057364804854a308054aa0c242
+

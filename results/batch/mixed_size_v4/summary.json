@@ -1,0 +1,17 @@
+{
+  "total_tests": 32,
+  "valid_comparisons": 32,
+  "invalid_comparisons": 0,
+  "state_disagreements": 10,
+  "observation_disagreements": 6,
+  "classifications": {
+    "HERD_SUPERSET": 8,
+    "RMEM_SUPERSET": 2,
+    "AGREEMENT": 22
+  },
+  "planned_tests": 32,
+  "completed_tests": 32,
+  "resumed_tests": 0,
+  "timeout_seconds": 60,
+  "elapsed_seconds": 22.682316718999573
+}

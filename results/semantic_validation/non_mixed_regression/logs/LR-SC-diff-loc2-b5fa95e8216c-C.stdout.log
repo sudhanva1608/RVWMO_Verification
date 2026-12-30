@@ -1,0 +1,14 @@
+Test LR-SC-diff-loc2 Allowed
+States 4
+0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;
+0:x1=0; 0:x4=0; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;
+0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=0; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;
+0:x1=0; 0:x4=1; 0:x8=1; 1:x1=0; 1:x4=1; 1:x8=1; [a]=1; [b]=1; [x]=0; [y]=0; [z]=0;
+No
+Witnesses
+Positive: 0 Negative: 4
+Condition exists ([x]=0 /\ [y]=1 /\ [z]=1 /\ [a]=1 /\ [b]=1 /\ 0:x1=0 /\ 0:x4=1 /\ 0:x8=0 /\ 1:x1=0 /\ 1:x4=1 /\ 1:x8=0)
+Observation LR-SC-diff-loc2 Never 0 4
+Time LR-SC-diff-loc2 0.01
+Hash=d56c5c61a11d1cf31c0f661139801b35
+

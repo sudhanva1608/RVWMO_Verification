@@ -1,0 +1,16 @@
+Test LR-SC-mixed1 Forbidden
+Memory-writes=
+States 7
+3     :>0:x5=0x0; 0:x8=0x0; 1:x5=0x0; 1:x8=0x1; x=0x1;  via "0;1;3;0;5"
+1     :>0:x5=0x0; 0:x8=0x0; 1:x5=0x1; 1:x8=0x0; x=0x100000001;  via "0;1;0;3;4;0"
+2     :>0:x5=0x0; 0:x8=0x0; 1:x5=0x1; 1:x8=0x1; x=0x1;  via "0;1;0;3;5"
+3     :>0:x5=0x0; 0:x8=0x1; 1:x5=0x0; 1:x8=0x0; x=0x100000000;  via "0;2;3;4;0"
+4     :>0:x5=0x0; 0:x8=0x1; 1:x5=0x0; 1:x8=0x1; x=0x0;  via "0;2;3;5"
+1     :>0:x5=0x100000000; 0:x8=0x0; 1:x5=0x0; 1:x8=0x0; x=0x100000001;  via "1;3;4;1;0;0"
+2     :>0:x5=0x100000000; 0:x8=0x1; 1:x5=0x0; 1:x8=0x0; x=0x100000000;  via "2;3;4;1;0"
+Unhandled exceptions 0
+Ok
+Condition ~exists (x=0x100000001 /\ 0:x5=0x0 /\ 0:x8=0x0 /\ 1:x5=0x0 /\ 1:x8=0x0)
+Hash=6d40c17556db9814d4d75344d1372197
+Observation LR-SC-mixed1 Never 0 7
+Runtime: 0.427285 sec

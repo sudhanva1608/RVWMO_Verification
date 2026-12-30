@@ -1,0 +1,13 @@
+Test CoWR Forbidden
+States 3
+0:x7=1; [x]=1;
+0:x7=1; [x]=2;
+0:x7=2; [x]=2;
+Ok
+Witnesses
+Positive: 3 Negative: 0
+Condition ~exists ([x]=1 /\ 0:x7=2)
+Observation CoWR Never 0 3
+Time CoWR 0.01
+Hash=61973d804361f2be5b04b1b5c60f9fa6
+

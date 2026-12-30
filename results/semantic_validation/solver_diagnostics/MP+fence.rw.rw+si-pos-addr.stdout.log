@@ -1,0 +1,14 @@
+Test MP+fence.rw.rw+si-pos-addr Allowed
+States 4
+1:x2=0; 1:x29=0;
+1:x2=0; 1:x29=16;
+1:x2=1; 1:x29=0;
+1:x2=1; 1:x29=16;
+Ok
+Witnesses
+Positive: 1 Negative: 3
+Condition exists (1:x29=16 /\ 1:x2=0)
+Observation MP+fence.rw.rw+si-pos-addr Sometimes 1 3
+Time MP+fence.rw.rw+si-pos-addr 0.01
+Hash=f1b56fd22af9d79cd16e786c456b5ffc
+

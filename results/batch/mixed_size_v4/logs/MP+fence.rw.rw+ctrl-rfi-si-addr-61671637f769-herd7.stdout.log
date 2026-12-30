@@ -1,0 +1,14 @@
+Test MP+fence.rw.rw+ctrl-rfi-si-addr Allowed
+States 4
+1:x5=0; 1:x9=1; 1:x11=0;
+1:x5=0; 1:x9=1; 1:x11=1;
+1:x5=1; 1:x9=1; 1:x11=0;
+1:x5=1; 1:x9=1; 1:x11=1;
+Ok
+Witnesses
+Positive: 1 Negative: 3
+Condition exists (1:x5=1 /\ 1:x9=1 /\ 1:x11=0)
+Observation MP+fence.rw.rw+ctrl-rfi-si-addr Sometimes 1 3
+Time MP+fence.rw.rw+ctrl-rfi-si-addr 0.02
+Hash=6e3a5f50a4159294aafbe0b4abcaa562
+

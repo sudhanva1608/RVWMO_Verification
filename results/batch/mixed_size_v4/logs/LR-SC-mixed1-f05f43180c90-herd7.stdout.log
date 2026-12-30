@@ -1,0 +1,11 @@
+Test LR-SC-mixed1 Forbidden
+States 1
+0:x5=0; 0:x8=1; 1:x5=0; 1:x8=1; [x]=0;
+Ok
+Witnesses
+Positive: 1 Negative: 0
+Condition ~exists ([x]=4294967297 /\ 0:x5=0 /\ 0:x8=0 /\ 1:x5=0 /\ 1:x8=0)
+Observation LR-SC-mixed1 Never 0 1
+Time LR-SC-mixed1 0.00
+Hash=ae5977d2e6f89995161447e584d13045
+

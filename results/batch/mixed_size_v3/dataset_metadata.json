@@ -1,0 +1,199 @@
+{
+  "dataset_commit": "08728edcd99c7e1819d2d4c6789df6d5299ccb69",
+  "total_tests": 32,
+  "manifest_sha256": "f04606f3e81a70eb9199be8016adfa419b03f1b025b0b15e9a133d0f85521cf6",
+  "tests": [
+    {
+      "name": "LB-mixed1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/HAND/LB-mixed1.litmus",
+      "sha256": "5782b591f78eb6cb51c8810813bcf3ce030e547992278ef55f23c33573eca96b",
+      "size_bytes": 972
+    },
+    {
+      "name": "LB-mixed2",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/HAND/LB-mixed2.litmus",
+      "sha256": "1c2e1d88d89c60047b11cbe4196a62e424279ddb77c487bd92eb5039a8f4b2dc",
+      "size_bytes": 896
+    },
+    {
+      "name": "LB-mixed3",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/HAND/LB-mixed3.litmus",
+      "sha256": "d86d93f202d45b4e4c40123435c055b323db8e9a9a06fceac62cf1d97c27538e",
+      "size_bytes": 686
+    },
+    {
+      "name": "LR-SC-mixed1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/HAND/LR-SC-mixed1.litmus",
+      "sha256": "8cb4be6859a89278a87a8f9e246f5042697a22733885773a707a2fbc2a725046",
+      "size_bytes": 643
+    },
+    {
+      "name": "LR-SC-mixed2",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/HAND/LR-SC-mixed2.litmus",
+      "sha256": "4d3ee3ed60eaafe32271e2c9a93229c8154d79480d9fd96d4a1895fd89119520",
+      "size_bytes": 703
+    },
+    {
+      "name": "LB+data+pod-rfi-pos-data+MIX1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/LB+data+pod-rfi-pos-data+MIX1.litmus",
+      "sha256": "e3c0560ef281dd37d07c569e96d4cc68219a9de13df917b589e761ad8064c11f",
+      "size_bytes": 825
+    },
+    {
+      "name": "MIX1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MIX1.litmus",
+      "sha256": "b0cc40b5282e64637eefda502baca09519cc7f6cffde41ab6e9fe032b6e2121c",
+      "size_bytes": 248
+    },
+    {
+      "name": "MP+fence.rw.rw+[fr-rf]-si1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+[fr-rf]-si1.litmus",
+      "sha256": "62cc9fb7c56b4905986296403f7a11d3b0a701f2fd2ffdbe85a5a4bde978f1a7",
+      "size_bytes": 501
+    },
+    {
+      "name": "MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+ctrl-rfi-si-addr+VAR1.litmus",
+      "sha256": "1f5f878d98870c0ee40556a4b8aaa8c6e339213378719d4e67c210a5ac2d6b69",
+      "size_bytes": 631
+    },
+    {
+      "name": "MP+fence.rw.rw+ctrl-rfi-si-addr",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+ctrl-rfi-si-addr.litmus",
+      "sha256": "582783282270376f3d4eb23a39e7d33e085d355805c0f095cfbb7b7809691320",
+      "size_bytes": 573
+    },
+    {
+      "name": "MP+fence.rw.rw+ctrl-si-rfi-addr",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+ctrl-si-rfi-addr.litmus",
+      "sha256": "d8112da07fe4a998a7a4120a15037d41b8904c934d70db17fd92ef51ebecc32c",
+      "size_bytes": 573
+    },
+    {
+      "name": "MP+fence.rw.rw+pos-si1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+pos-si1.litmus",
+      "sha256": "3c937f37716361c4d45e34e8aab5df85c8f3d529550a8a2ddbf2e700786f8e8b",
+      "size_bytes": 406
+    },
+    {
+      "name": "MP+fence.rw.rw+si-pos-addr",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si-pos-addr.litmus",
+      "sha256": "beba27bcf181c4b0588c05de12f7d30bced4967463fcd8bfc8950f2780bf51b8",
+      "size_bytes": 577
+    },
+    {
+      "name": "MP+fence.rw.rw+si",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si.litmus",
+      "sha256": "df538770fb69ce013a3f909b7f48787d632d890f86d590cf8fe0697420c69c9c",
+      "size_bytes": 388
+    },
+    {
+      "name": "MP+fence.rw.rw+si1",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si1.litmus",
+      "sha256": "43d8659e73093ba22e9f7aef3913b08a4af506ed9ebb6938d7ae5676895b036b",
+      "size_bytes": 389
+    },
+    {
+      "name": "MP+fence.rw.rw+si127",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si127.litmus",
+      "sha256": "12b7d8c218b84dbc8ac28fddb59a86f9ccb52862b1a2f35c8a7e5107f67bba8a",
+      "size_bytes": 457
+    },
+    {
+      "name": "MP+fence.rw.rw+si15",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si15.litmus",
+      "sha256": "880cba0005e53204834c25ccc6235e2becf33c2833e5a99e64ea12f55ade37ab",
+      "size_bytes": 414
+    },
+    {
+      "name": "MP+fence.rw.rw+si3",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si3.litmus",
+      "sha256": "506f32bbb4802914c85e8d0486b03f3d31e9919d8dea8910e12691d60fae096d",
+      "size_bytes": 393
+    },
+    {
+      "name": "MP+fence.rw.rw+si31",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si31.litmus",
+      "sha256": "0b117cd73a7693388652830d10b4b3f1cfb457ec907ddd6d47adfba8b4a0bbcb",
+      "size_bytes": 414
+    },
+    {
+      "name": "MP+fence.rw.rw+si63",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si63.litmus",
+      "sha256": "c2d62e9d257b6b6601fcbee8368827e3267d008587580821d5eafeee9dd149b4",
+      "size_bytes": 414
+    },
+    {
+      "name": "MP+fence.rw.rw+si7",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+fence.rw.rw+si7.litmus",
+      "sha256": "3382038a4fba21492399c8ec05044d6e1a5278dbdc53a649bafefbbcbf301277",
+      "size_bytes": 393
+    },
+    {
+      "name": "MP+si+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si+fence.rw.rw.litmus",
+      "sha256": "e0d10000dbc28f7fc51582544b83436c29ca0d0df54ba9d63c491388ec31a997",
+      "size_bytes": 389
+    },
+    {
+      "name": "MP+si1+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si1+fence.rw.rw.litmus",
+      "sha256": "96e630fae5a9602a0d4316b68c848a87d2bd36112653263d1d0432bd563c3734",
+      "size_bytes": 378
+    },
+    {
+      "name": "MP+si127+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si127+fence.rw.rw.litmus",
+      "sha256": "dc4134d30b541c01f444aa68c43b84916407af5a469aac88afa49b77f38679bc",
+      "size_bytes": 438
+    },
+    {
+      "name": "MP+si15+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si15+fence.rw.rw.litmus",
+      "sha256": "9270cc3d8125ae38fd78598abae244882ecb568baaa199f9cfc49a57711e0a50",
+      "size_bytes": 399
+    },
+    {
+      "name": "MP+si3+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si3+fence.rw.rw.litmus",
+      "sha256": "cc5560d1c9feccbbf415a80e5b68d7b2eae0f8b083460aa432f556125e9014cc",
+      "size_bytes": 382
+    },
+    {
+      "name": "MP+si31+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si31+fence.rw.rw.litmus",
+      "sha256": "5e3ec9a746ec7228faafc83874f64902d603a7fa88c8cf6c2f916ab6d8f7e46e",
+      "size_bytes": 399
+    },
+    {
+      "name": "MP+si63+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si63+fence.rw.rw.litmus",
+      "sha256": "18c1180575ee44d9e81698790792bba1b4fc3317f66fc2073bd578ca192da144",
+      "size_bytes": 399
+    },
+    {
+      "name": "MP+si7+fence.rw.rw",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si7+fence.rw.rw.litmus",
+      "sha256": "755884b4bdc9dedef8969868eedfa126237ac9a69946a6c0bc118cc4dbcf0853",
+      "size_bytes": 382
+    },
+    {
+      "name": "MP+sis",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+sis.litmus",
+      "sha256": "33018eaf954e75b2d779f965e03fda4e60587133b9a7c21d01a02064e088e4ed",
+      "size_bytes": 238
+    },
+    {
+      "name": "S+fence.rw.rw+si-pos-addr",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/S+fence.rw.rw+si-pos-addr.litmus",
+      "sha256": "83e51e037c7937c27750bcd74beacf44682782c3f28e7a526889f96b11c55fb6",
+      "size_bytes": 583
+    },
+    {
+      "name": "WRR+2W+sis",
+      "path": "external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/WRR+2W+sis.litmus",
+      "sha256": "5b5f3290ae5d7d128fb757711873777e033f49142bbef3d1875a3544f890642a",
+      "size_bytes": 684
+    }
+  ]
+}

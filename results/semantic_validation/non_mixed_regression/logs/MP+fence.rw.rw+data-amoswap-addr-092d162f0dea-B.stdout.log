@@ -1,0 +1,13 @@
+Test MP+fence.rw.rw+data-amoswap-addr Allowed
+States 3
+1:x5=0; 1:x10=0;
+1:x5=0; 1:x10=1;
+1:x5=1; 1:x10=1;
+No
+Witnesses
+Positive: 0 Negative: 3
+Condition exists (1:x5=1 /\ 1:x10=0)
+Observation MP+fence.rw.rw+data-amoswap-addr Never 0 3
+Time MP+fence.rw.rw+data-amoswap-addr 0.01
+Hash=3e68c57c57dac8921aab7ce66e24d630
+

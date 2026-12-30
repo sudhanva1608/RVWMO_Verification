@@ -227,7 +227,6 @@ f6f2a47ece1af5f2294c0ead90260105cf2629704f7ecac572e6ba6a01787cf3  external/herdt
 8c990b504ecb3b4a3d18a896fb93b303e72aa755f86ff1a01e7523928ff83b7e  external/herdtools7-experimental/herd/libdir/xchg.def
 Verification source checksums:
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  src/verifier/__init__.py
-e93e370b897724964d8d29feb55822d2c5f976dbaafb4ebcad1005154476aed6  src/verifier/comparator.py
 16c3ce32d4a68b56a4edc21c7dae91c8f7706ec06681a1d3ca78b8ed756b6ecc  src/verifier/reporter.py
 582f0b35a36b8b0bcb6438e2adc7b00acbf7c9ba1d7426fb7096cbc6789a694a  src/verifier/runner.py
 5df6fca6cc1c0352f61cbb8d3792fb69dc9e1e578765a3e9f66e68894161e2eb  src/verifier/tools.py
@@ -237,3 +236,4 @@ rmem eager: true
 rmem hash_prune: true
 203e46a86deab2d0fbce9ee16805613d52a817565e13f5f1a9f8ca35d568c662  src/verifier/batch.py
 e584ba8dcf5c6837c70c7a21389c06787b203dcc240f7a516fabd12c27f288a3  src/verifier/parser.py
+73be1101ef0cceb3c5d1dc608603b3c27c00d0c67026cce20412cecc57dd8cf9  src/verifier/comparator.py

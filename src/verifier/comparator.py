@@ -41,6 +41,14 @@ class ComparisonResult:
 
 class StateComparator:
 
+    def __init__(
+        self,
+        allow_duplicate_observations: bool = False,
+    ):
+        self.allow_duplicate_observations = (
+            allow_duplicate_observations
+        )
+
     @staticmethod
     def canonicalize(state: dict[str, int]) -> State:
         return tuple(sorted(state.items()))
@@ -104,7 +112,7 @@ class StateComparator:
             for state in rmem.states
         }
 
-        if (
+        if not self.allow_duplicate_observations and (
             len(herd_states) != herd.state_count
             or len(rmem_states) != rmem.state_count
         ):

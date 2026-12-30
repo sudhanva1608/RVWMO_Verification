@@ -1,0 +1,22 @@
+{
+  "tool": "herd7",
+  "test": "MP+si15+fence.rw.rw",
+  "command": [
+    "opam",
+    "exec",
+    "--switch=default",
+    "--",
+    "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/_build/install/default/bin/herd7",
+    "-set-libdir",
+    "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir",
+    "-model",
+    "/home/jarvis/research/RVWMO_Verification/external/herdtools7-experimental/herd/libdir/riscv.cat",
+    "-variant",
+    "mixed,SplittedRMW,unaligned",
+    "/home/jarvis/research/RVWMO_Verification/external/litmus-tests-riscv/tests/mixed-size/SF_THESIS/HAND/MP+si15+fence.rw.rw.litmus"
+  ],
+  "returncode": 0,
+  "runtime": 0.043269610999971064,
+  "timed_out": false,
+  "error": null
+}
